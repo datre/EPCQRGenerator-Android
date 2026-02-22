@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Aanmaken";
+"tab.drafts" = "Concepten";
+
+/* SimplePaymentView */
+"simple.title" = "Betaling aanmaken";
+"simple.header.subtitle" = "Maak QR-codes voor SEPA-betalingen";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Ongeldige IBAN-controlecijfers";
+"simple.field.recipient" = "Naam ontvanger";
+"simple.field.recipient.placeholder" = "Jan Jansen";
+"simple.field.amount" = "Bedrag (optioneel)";
+"simple.field.reference" = "Betalingsreferentie (optioneel)";
+"simple.field.reference.placeholder" = "Factuur 12345";
+"simple.button.generate" = "QR-code genereren";
+"simple.button.advanced" = "Geavanceerd";
+"simple.button.save" = "Concept opslaan";
+"simple.alert.save.title" = "Concept opslaan";
+"simple.alert.save.message" = "Voer een naam in voor dit concept";
+"simple.alert.save.placeholder" = "Conceptnaam";
+"simple.alert.save.cancel" = "Annuleren";
+"simple.alert.save.confirm" = "Opslaan";
+"simple.draft.default_name" = "Betaling aan %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Geavanceerde instellingen";
+"advanced.button.done" = "Klaar";
+"advanced.section.technical" = "Technische velden";
+"advanced.section.technical.footer" = "Deze velden zijn ingesteld op standaardwaarden volgens de EPC-specificatie";
+"advanced.section.bank" = "Bankinformatie";
+"advanced.section.purpose" = "Betalingsdoel";
+"advanced.section.references" = "Betalingsreferenties";
+"advanced.section.references.footer" = "Opmerking: Gebruik ofwel een gestructureerde referentie OF een ongestructureerde omschrijving, niet beide";
+"advanced.section.additional" = "Aanvullende informatie";
+"advanced.field.servicetag" = "Servicetag";
+"advanced.field.servicetag.info" = "Altijd 'BCD' voor EPC QR-codes";
+"advanced.field.version" = "Versie";
+"advanced.field.version.info" = "EPC QR-codeversie, doorgaans '002'";
+"advanced.field.charset" = "Tekenset";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identificatie";
+"advanced.field.identification.info" = "'SCT' = SEPA-overschrijving";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Bankidentificatiecode (optioneel). Kan leeg worden gelaten voor SEPA-betalingen binnen hetzelfde land.";
+"advanced.field.purpose_code" = "Doelcode";
+"advanced.field.purpose_code.info" = "4-tekens SEPA-doelcode (optioneel). Voorbeelden: SALA (Salaris), PENS (Pensioen), SUPP (Leveranciersbetaling)";
+"advanced.field.structured_ref" = "Gestructureerde referentie";
+"advanced.field.structured_ref.info" = "ISO 11649 RF crediteurverwijzing (optioneel). Gebruikt voor automatische betalingsafstemming. Voorbeeld: RF18539007547034";
+"advanced.field.unstructured" = "Ongestructureerde omschrijving";
+"advanced.field.unstructured.info" = "Vrije tekst betalingsreferentie (max. 140 tekens). Dit is het bericht dat op het rekeningafschrift verschijnt.";
+"advanced.field.beneficiary_info" = "Informatie begunstigde";
+"advanced.field.beneficiary_info.info" = "Aanvullende informatie van begunstigde aan betaler (max. 70 tekens). Zelden gebruikt.";
+"advanced.field.beneficiary_info.placeholder" = "Bedankt voor uw betaling";
+"advanced.chars_count" = "%d/%d tekens";
+"advanced.info.title" = "Informatie";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "QR-code";
+"qr.button.done" = "Klaar";
+"qr.scan_hint" = "Scan met uw bankapp";
+"qr.section.details" = "Betalingsgegevens";
+"qr.label.recipient" = "Ontvanger";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Bedrag";
+"qr.label.reference" = "Referentie";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "QR-code delen";
+"qr.button.copy_epc" = "EPC-tekenreeks kopiëren";
+"qr.alert.copied.title" = "Gekopieerd!";
+"qr.alert.copied.message" = "EPC-tekenreeks gekopieerd naar klembord";
+"qr.validation.title" = "Validatiefouten";
+
+/* DraftsListView */
+"drafts.title" = "Opgeslagen concepten";
+"drafts.empty.title" = "Geen opgeslagen concepten";
+"drafts.empty.subtitle" = "Sla betalingsgegevens op om later snel QR-codes te maken";
+"drafts.swipe.delete" = "Verwijderen";
+"drafts.swipe.qrcode" = "QR-code";
+"drafts.row.updated" = "Bijgewerkt %@";
+
+/* EditDraftView */
+"edit.title" = "Concept bewerken";
+"edit.button.cancel" = "Annuleren";
+"edit.button.save" = "Opslaan";
+"edit.section.name" = "Conceptnaam";
+"edit.section.details" = "Betalingsgegevens";
+"edit.field.draft_name" = "Conceptnaam";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Naam ontvanger";
+"edit.field.amount" = "Bedrag (optioneel)";
+"edit.field.reference" = "Betalingsreferentie";
+"edit.button.advanced" = "Geavanceerde instellingen";
+"edit.button.generate" = "QR-code genereren";
+"edit.button.save_as_new" = "Opslaan als nieuw concept";
+"edit.alert.save_new.title" = "Opslaan als nieuw concept";
+"edit.alert.save_new.message" = "Voer een naam in voor het nieuwe concept";
+"edit.alert.save_new.placeholder" = "Conceptnaam";
+"drafts.section.folders" = "Mappen";
+"drafts.section.drafts" = "Concepten";
+"drafts.folder.new_title" = "Nieuwe map";
+"drafts.folder.new_placeholder" = "Mapnaam";
+"drafts.folder.new_message" = "Voer een naam in voor de nieuwe map";
+"drafts.folder.draft_count" = "%d concept(en)";
+"drafts.folder.delete_title" = "Map verwijderen";
+"drafts.folder.delete_message" = "Concepten in deze map worden verplaatst naar de hoofdlijst";
+"drafts.folder.delete_confirm" = "Verwijderen";
+"drafts.folder.rename_title" = "Map hernoemen";
+"drafts.folder.rename" = "Hernoemen";
+"drafts.swipe.move" = "Verplaatsen";
+"drafts.move.title" = "Verplaatsen naar map";
+"drafts.move.no_folder" = "Geen map";
+"drafts.search.prompt" = "Concepten zoeken";
+"drafts.search.no_results" = "Geen concepten gevonden";

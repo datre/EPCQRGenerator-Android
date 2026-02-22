@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Utwórz";
+"tab.drafts" = "Wersje robocze";
+
+/* SimplePaymentView */
+"simple.title" = "Utwórz płatność";
+"simple.header.subtitle" = "Twórz kody QR dla płatności SEPA";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Nieprawidłowa suma kontrolna IBAN";
+"simple.field.recipient" = "Nazwa odbiorcy";
+"simple.field.recipient.placeholder" = "Jan Kowalski";
+"simple.field.amount" = "Kwota (opcjonalne)";
+"simple.field.reference" = "Tytuł płatności (opcjonalne)";
+"simple.field.reference.placeholder" = "Faktura 12345";
+"simple.button.generate" = "Generuj kod QR";
+"simple.button.advanced" = "Zaawansowane";
+"simple.button.save" = "Zapisz wersję roboczą";
+"simple.alert.save.title" = "Zapisz wersję roboczą";
+"simple.alert.save.message" = "Wprowadź nazwę tej wersji roboczej";
+"simple.alert.save.placeholder" = "Nazwa wersji roboczej";
+"simple.alert.save.cancel" = "Anuluj";
+"simple.alert.save.confirm" = "Zapisz";
+"simple.draft.default_name" = "Płatność dla %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Ustawienia zaawansowane";
+"advanced.button.done" = "Gotowe";
+"advanced.section.technical" = "Pola techniczne";
+"advanced.section.technical.footer" = "Te pola są ustawione na wartości standardowe zgodnie ze specyfikacją EPC";
+"advanced.section.bank" = "Informacje bankowe";
+"advanced.section.purpose" = "Cel płatności";
+"advanced.section.references" = "Odniesienia do płatności";
+"advanced.section.references.footer" = "Uwaga: Użyj referencji strukturowanej LUB opisu niestrukturowanego, ale nie obu";
+"advanced.section.additional" = "Dodatkowe informacje";
+"advanced.field.servicetag" = "Tag usługi";
+"advanced.field.servicetag.info" = "Zawsze 'BCD' dla kodów QR EPC";
+"advanced.field.version" = "Wersja";
+"advanced.field.version.info" = "Wersja kodu QR EPC, zazwyczaj '002'";
+"advanced.field.charset" = "Zestaw znaków";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identyfikacja";
+"advanced.field.identification.info" = "'SCT' = Przelew SEPA";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Kod identyfikacyjny banku (opcjonalne). Może być puste dla płatności SEPA w obrębie tego samego kraju.";
+"advanced.field.purpose_code" = "Kod celu";
+"advanced.field.purpose_code.info" = "4-znakowy kod celu SEPA (opcjonalne). Przykłady: SALA (Wynagrodzenie), PENS (Emerytura), SUPP (Płatność dostawcy)";
+"advanced.field.structured_ref" = "Referencja strukturowana";
+"advanced.field.structured_ref.info" = "ISO 11649 RF referencja wierzyciela (opcjonalne). Stosowana do automatycznego uzgadniania płatności. Przykład: RF18539007547034";
+"advanced.field.unstructured" = "Opis niestrukturowany";
+"advanced.field.unstructured.info" = "Dowolna referencja płatności (maks. 140 znaków). Ta wiadomość pojawia się na wyciągu bankowym.";
+"advanced.field.beneficiary_info" = "Informacje o beneficjencie";
+"advanced.field.beneficiary_info.info" = "Dodatkowe informacje od beneficjenta do płatnika (maks. 70 znaków). Rzadko stosowane.";
+"advanced.field.beneficiary_info.placeholder" = "Dziękujemy za płatność";
+"advanced.chars_count" = "%d/%d znaków";
+"advanced.info.title" = "Informacje";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "Kod QR";
+"qr.button.done" = "Gotowe";
+"qr.scan_hint" = "Zeskanuj aplikacją bankową";
+"qr.section.details" = "Szczegóły płatności";
+"qr.label.recipient" = "Odbiorca";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Kwota";
+"qr.label.reference" = "Tytuł";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Udostępnij kod QR";
+"qr.button.copy_epc" = "Kopiuj ciąg EPC";
+"qr.alert.copied.title" = "Skopiowano!";
+"qr.alert.copied.message" = "Ciąg EPC skopiowany do schowka";
+"qr.validation.title" = "Błędy walidacji";
+
+/* DraftsListView */
+"drafts.title" = "Zapisane wersje robocze";
+"drafts.empty.title" = "Brak zapisanych wersji roboczych";
+"drafts.empty.subtitle" = "Zapisz dane płatności, aby szybko tworzyć kody QR później";
+"drafts.swipe.delete" = "Usuń";
+"drafts.swipe.qrcode" = "Kod QR";
+"drafts.row.updated" = "Zaktualizowano %@";
+
+/* EditDraftView */
+"edit.title" = "Edytuj wersję roboczą";
+"edit.button.cancel" = "Anuluj";
+"edit.button.save" = "Zapisz";
+"edit.section.name" = "Nazwa wersji roboczej";
+"edit.section.details" = "Szczegóły płatności";
+"edit.field.draft_name" = "Nazwa wersji roboczej";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Nazwa odbiorcy";
+"edit.field.amount" = "Kwota (opcjonalne)";
+"edit.field.reference" = "Tytuł płatności";
+"edit.button.advanced" = "Ustawienia zaawansowane";
+"edit.button.generate" = "Generuj kod QR";
+"edit.button.save_as_new" = "Zapisz jako nowy szkic";
+"edit.alert.save_new.title" = "Zapisz jako nowy szkic";
+"edit.alert.save_new.message" = "Wprowadź nazwę dla nowego szkicu";
+"edit.alert.save_new.placeholder" = "Nazwa szkicu";
+"drafts.section.folders" = "Foldery";
+"drafts.section.drafts" = "Szkice";
+"drafts.folder.new_title" = "Nowy folder";
+"drafts.folder.new_placeholder" = "Nazwa folderu";
+"drafts.folder.new_message" = "Wprowadź nazwę dla nowego folderu";
+"drafts.folder.draft_count" = "%d szkic(e)";
+"drafts.folder.delete_title" = "Usuń folder";
+"drafts.folder.delete_message" = "Szkice w tym folderze zostaną przeniesione do głównej listy";
+"drafts.folder.delete_confirm" = "Usuń";
+"drafts.folder.rename_title" = "Zmień nazwę folderu";
+"drafts.folder.rename" = "Zmień nazwę";
+"drafts.swipe.move" = "Przenieś";
+"drafts.move.title" = "Przenieś do folderu";
+"drafts.move.no_folder" = "Bez folderu";
+"drafts.search.prompt" = "Szukaj szkiców";
+"drafts.search.no_results" = "Nie znaleziono szkiców";

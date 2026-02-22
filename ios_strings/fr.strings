@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Créer";
+"tab.drafts" = "Brouillons";
+
+/* SimplePaymentView */
+"simple.title" = "Créer un paiement";
+"simple.header.subtitle" = "Créer des QR codes de paiement SEPA";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Somme de contrôle IBAN invalide";
+"simple.field.recipient" = "Nom du bénéficiaire";
+"simple.field.recipient.placeholder" = "Jean Dupont";
+"simple.field.amount" = "Montant (Optionnel)";
+"simple.field.reference" = "Référence de paiement (Optionnel)";
+"simple.field.reference.placeholder" = "Facture 12345";
+"simple.button.generate" = "Générer le QR code";
+"simple.button.advanced" = "Avancé";
+"simple.button.save" = "Enregistrer";
+"simple.alert.save.title" = "Enregistrer le brouillon";
+"simple.alert.save.message" = "Entrez un nom pour ce brouillon";
+"simple.alert.save.placeholder" = "Nom du brouillon";
+"simple.alert.save.cancel" = "Annuler";
+"simple.alert.save.confirm" = "Enregistrer";
+"simple.draft.default_name" = "Paiement à %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Paramètres avancés";
+"advanced.button.done" = "Terminé";
+"advanced.section.technical" = "Champs techniques";
+"advanced.section.technical.footer" = "Ces champs sont définis selon les valeurs standard de la spécification EPC";
+"advanced.section.bank" = "Informations bancaires";
+"advanced.section.purpose" = "Objet du paiement";
+"advanced.section.references" = "Références de paiement";
+"advanced.section.references.footer" = "Remarque : Utilisez soit la référence structurée SOIT le motif non structuré, pas les deux";
+"advanced.section.additional" = "Informations complémentaires";
+"advanced.field.servicetag" = "Tag de service";
+"advanced.field.servicetag.info" = "Toujours 'BCD' pour les QR codes EPC";
+"advanced.field.version" = "Version";
+"advanced.field.version.info" = "Version du QR code EPC, typiquement '002'";
+"advanced.field.charset" = "Jeu de caractères";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identification";
+"advanced.field.identification.info" = "'SCT' = Virement SEPA";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Code d'identification bancaire (optionnel). Peut être laissé vide pour les paiements SEPA dans le même pays.";
+"advanced.field.purpose_code" = "Code d'objet";
+"advanced.field.purpose_code.info" = "Code d'objet SEPA à 4 caractères (optionnel). Exemples : SALA (Salaire), PENS (Pension), SUPP (Fournisseur)";
+"advanced.field.structured_ref" = "Référence structurée";
+"advanced.field.structured_ref.info" = "Référence créancier RF ISO 11649 (optionnel). Utilisée pour le rapprochement automatique. Exemple : RF18539007547034";
+"advanced.field.unstructured" = "Motif non structuré";
+"advanced.field.unstructured.info" = "Référence de paiement en texte libre (max. 140 caractères). Ce message apparaît sur le relevé bancaire.";
+"advanced.field.beneficiary_info" = "Informations bénéficiaire";
+"advanced.field.beneficiary_info.info" = "Informations supplémentaires du bénéficiaire au payeur (max. 70 caractères). Rarement utilisé.";
+"advanced.field.beneficiary_info.placeholder" = "Merci pour votre paiement";
+"advanced.chars_count" = "%d/%d caractères";
+"advanced.info.title" = "Information";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "QR Code";
+"qr.button.done" = "Terminé";
+"qr.scan_hint" = "Scannez avec votre application bancaire";
+"qr.section.details" = "Détails du paiement";
+"qr.label.recipient" = "Bénéficiaire";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Montant";
+"qr.label.reference" = "Référence";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Partager le QR code";
+"qr.button.copy_epc" = "Copier la chaîne EPC";
+"qr.alert.copied.title" = "Copié !";
+"qr.alert.copied.message" = "Chaîne EPC copiée dans le presse-papiers";
+"qr.validation.title" = "Erreurs de validation";
+
+/* DraftsListView */
+"drafts.title" = "Brouillons enregistrés";
+"drafts.empty.title" = "Aucun brouillon";
+"drafts.empty.subtitle" = "Enregistrez des détails de paiement pour créer rapidement des QR codes plus tard";
+"drafts.swipe.delete" = "Supprimer";
+"drafts.swipe.qrcode" = "QR Code";
+"drafts.row.updated" = "Mis à jour %@";
+
+/* EditDraftView */
+"edit.title" = "Modifier le brouillon";
+"edit.button.cancel" = "Annuler";
+"edit.button.save" = "Enregistrer";
+"edit.section.name" = "Nom du brouillon";
+"edit.section.details" = "Détails du paiement";
+"edit.field.draft_name" = "Nom du brouillon";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Nom du bénéficiaire";
+"edit.field.amount" = "Montant (Optionnel)";
+"edit.field.reference" = "Référence de paiement";
+"edit.button.advanced" = "Paramètres avancés";
+"edit.button.generate" = "Générer le QR code";
+"edit.button.save_as_new" = "Enregistrer comme nouveau brouillon";
+"edit.alert.save_new.title" = "Enregistrer comme nouveau brouillon";
+"edit.alert.save_new.message" = "Entrez un nom pour le nouveau brouillon";
+"edit.alert.save_new.placeholder" = "Nom du brouillon";
+"drafts.section.folders" = "Dossiers";
+"drafts.section.drafts" = "Brouillons";
+"drafts.folder.new_title" = "Nouveau dossier";
+"drafts.folder.new_placeholder" = "Nom du dossier";
+"drafts.folder.new_message" = "Entrez un nom pour le nouveau dossier";
+"drafts.folder.draft_count" = "%d brouillon(s)";
+"drafts.folder.delete_title" = "Supprimer le dossier";
+"drafts.folder.delete_message" = "Les brouillons de ce dossier seront déplacés dans la liste principale";
+"drafts.folder.delete_confirm" = "Supprimer";
+"drafts.folder.rename_title" = "Renommer le dossier";
+"drafts.folder.rename" = "Renommer";
+"drafts.swipe.move" = "Déplacer";
+"drafts.move.title" = "Déplacer dans un dossier";
+"drafts.move.no_folder" = "Aucun dossier";
+"drafts.search.prompt" = "Rechercher des brouillons";
+"drafts.search.no_results" = "Aucun brouillon trouvé";

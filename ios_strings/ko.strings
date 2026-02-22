@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "생성";
+"tab.drafts" = "임시 저장";
+
+/* SimplePaymentView */
+"simple.title" = "송금 생성";
+"simple.header.subtitle" = "SEPA 송금용 QR 코드 생성";
+"simple.field.iban" = "IBAN (계좌번호)";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "유효하지 않은 IBAN 체크섬입니다";
+"simple.field.recipient" = "수취인 성명";
+"simple.field.recipient.placeholder" = "홍길동";
+"simple.field.amount" = "금액 (선택 사항)";
+"simple.field.reference" = "송금 참조 (선택 사항)";
+"simple.field.reference.placeholder" = "송장 번호 12345";
+"simple.button.generate" = "QR 코드 생성";
+"simple.button.advanced" = "고급 설정";
+"simple.button.save" = "임시 저장";
+"simple.alert.save.title" = "임시 저장";
+"simple.alert.save.message" = "이 항목의 이름을 입력하세요";
+"simple.alert.save.placeholder" = "이름";
+"simple.alert.save.cancel" = "취소";
+"simple.alert.save.confirm" = "저장";
+"simple.draft.default_name" = "%@에게 송금";
+
+/* AdvancedPaymentView */
+"advanced.title" = "고급 설정";
+"advanced.button.done" = "완료";
+"advanced.section.technical" = "기술 필드";
+"advanced.section.technical.footer" = "이 필드들은 EPC 표준 규격에 따른 기본값으로 설정되어 있습니다";
+"advanced.section.bank" = "은행 정보";
+"advanced.section.purpose" = "송금 목적";
+"advanced.section.references" = "송금 참조";
+"advanced.section.references.footer" = "참고: '구조화된 참조' 또는 '비구조화된 비고' 중 하나만 사용하세요";
+"advanced.section.additional" = "추가 정보";
+"advanced.field.servicetag" = "서비스 태그";
+"advanced.field.servicetag.info" = "EPC QR 코드의 경우 항상 'BCD'입니다";
+"advanced.field.version" = "버전";
+"advanced.field.version.info" = "EPC QR 코드 버전, 일반적으로 '002'";
+"advanced.field.charset" = "문자 집합";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "식별 코드";
+"advanced.field.identification.info" = "'SCT' = SEPA 계좌 이체";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "은행 식별 코드(선택 사항). 동일 국가 내 SEPA 송금 시 비워둘 수 있습니다.";
+"advanced.field.purpose_code" = "목적 코드";
+"advanced.field.purpose_code.info" = "4자리 SEPA 목적 코드(선택 사항). 예: SALA (급여), PENS (연금), SUPP (공급업체 결제)";
+"advanced.field.structured_ref" = "구조화된 참조";
+"advanced.field.structured_ref.info" = "ISO 11649 RF 채권자 참조(선택 사항). 자동 입금 확인에 사용됩니다. 예: RF18539007547034";
+"advanced.field.unstructured" = "비구조화된 비고";
+"advanced.field.unstructured.info" = "자유 형식의 송금 참조(최대 140자). 은행 통장에 표시되는 메시지입니다.";
+"advanced.field.beneficiary_info" = "수취인 정보";
+"advanced.field.beneficiary_info.info" = "수취인이 송금인에게 전달하는 추가 정보(최대 70자). 거의 사용되지 않습니다.";
+"advanced.field.beneficiary_info.placeholder" = "결제해 주셔서 감사합니다";
+"advanced.chars_count" = "%d/%d 자";
+"advanced.info.title" = "정보";
+"advanced.info.ok" = "확인";
+
+/* QRCodeView */
+"qr.title" = "QR 코드";
+"qr.button.done" = "완료";
+"qr.scan_hint" = "은행 앱으로 스캔하세요";
+"qr.section.details" = "송금 상세 정보";
+"qr.label.recipient" = "수취인";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "금액";
+"qr.label.reference" = "참조";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "QR 코드 공유";
+"qr.button.copy_epc" = "EPC 문자열 복사";
+"qr.alert.copied.title" = "복사 완료!";
+"qr.alert.copied.message" = "EPC 문자열이 클립보드에 복사되었습니다";
+"qr.validation.title" = "유효성 검사 오류";
+
+/* DraftsListView */
+"drafts.title" = "저장된 항목";
+"drafts.empty.title" = "저장된 항목 없음";
+"drafts.empty.subtitle" = "송금 정보를 저장하여 나중에 빠르게 QR 코드를 생성하세요";
+"drafts.swipe.delete" = "삭제";
+"drafts.swipe.qrcode" = "QR 코드";
+"drafts.row.updated" = "수정일 %@";
+
+/* EditDraftView */
+"edit.title" = "항목 편집";
+"edit.button.cancel" = "취소";
+"edit.button.save" = "저장";
+"edit.section.name" = "항목 이름";
+"edit.section.details" = "송금 상세 정보";
+"edit.field.draft_name" = "항목 이름";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "수취인 성명";
+"edit.field.amount" = "금액 (선택 사항)";
+"edit.field.reference" = "송금 참조";
+"edit.button.advanced" = "고급 설정";
+"edit.button.generate" = "QR 코드 생성";
+"edit.button.save_as_new" = "새 임시 저장으로 저장";
+"edit.alert.save_new.title" = "새 임시 저장으로 저장";
+"edit.alert.save_new.message" = "새 임시 저장의 이름을 입력하세요";
+"edit.alert.save_new.placeholder" = "임시 저장 이름";
+"drafts.section.folders" = "폴더";
+"drafts.section.drafts" = "임시 저장";
+"drafts.folder.new_title" = "새 폴더";
+"drafts.folder.new_placeholder" = "폴더 이름";
+"drafts.folder.new_message" = "새 폴더의 이름을 입력하세요";
+"drafts.folder.draft_count" = "%d개의 임시 저장";
+"drafts.folder.delete_title" = "폴더 삭제";
+"drafts.folder.delete_message" = "이 폴더의 임시 저장 항목이 기본 목록으로 이동됩니다";
+"drafts.folder.delete_confirm" = "삭제";
+"drafts.folder.rename_title" = "폴더 이름 바꾸기";
+"drafts.folder.rename" = "이름 바꾸기";
+"drafts.swipe.move" = "이동";
+"drafts.move.title" = "폴더로 이동";
+"drafts.move.no_folder" = "폴더 없음";
+"drafts.search.prompt" = "임시 저장 검색";
+"drafts.search.no_results" = "임시 저장을 찾을 수 없습니다";

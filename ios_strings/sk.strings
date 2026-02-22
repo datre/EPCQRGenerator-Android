@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Vytvoriť";
+"tab.drafts" = "Koncepty";
+
+/* SimplePaymentView */
+"simple.title" = "Vytvoriť platbu";
+"simple.header.subtitle" = "Vytvárajte QR kódy pre platby SEPA";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Neplatný kontrolný súčet IBAN";
+"simple.field.recipient" = "Meno príjemcu";
+"simple.field.recipient.placeholder" = "Ján Novák";
+"simple.field.amount" = "Suma (voliteľné)";
+"simple.field.reference" = "Referencia platby (voliteľné)";
+"simple.field.reference.placeholder" = "Faktúra 12345";
+"simple.button.generate" = "Generovať QR kód";
+"simple.button.advanced" = "Rozšírené";
+"simple.button.save" = "Uložiť koncept";
+"simple.alert.save.title" = "Uložiť koncept";
+"simple.alert.save.message" = "Zadajte názov tohto konceptu";
+"simple.alert.save.placeholder" = "Názov konceptu";
+"simple.alert.save.cancel" = "Zrušiť";
+"simple.alert.save.confirm" = "Uložiť";
+"simple.draft.default_name" = "Platba pre %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Rozšírené nastavenia";
+"advanced.button.done" = "Hotovo";
+"advanced.section.technical" = "Technické polia";
+"advanced.section.technical.footer" = "Tieto polia sú nastavené na štandardné hodnoty podľa špecifikácie EPC";
+"advanced.section.bank" = "Bankové informácie";
+"advanced.section.purpose" = "Účel platby";
+"advanced.section.references" = "Referencie platby";
+"advanced.section.references.footer" = "Poznámka: Použite buď štruktúrovanú referenciu, ALEBO neštruktúrovaný popis, nie oboje";
+"advanced.section.additional" = "Ďalšie informácie";
+"advanced.field.servicetag" = "Servisná značka";
+"advanced.field.servicetag.info" = "Vždy 'BCD' pre EPC QR kódy";
+"advanced.field.version" = "Verzia";
+"advanced.field.version.info" = "Verzia EPC QR kódu, zvyčajne '002'";
+"advanced.field.charset" = "Sada znakov";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identifikácia";
+"advanced.field.identification.info" = "'SCT' = SEPA úverový prevod";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Identifikačný kód banky (voliteľné). Môže zostať prázdne pre platby SEPA v rámci rovnakej krajiny.";
+"advanced.field.purpose_code" = "Kód účelu";
+"advanced.field.purpose_code.info" = "4-znakový kód účelu SEPA (voliteľné). Príklady: SALA (Mzda), PENS (Dôchodok), SUPP (Platba dodávateľovi)";
+"advanced.field.structured_ref" = "Štruktúrovaná referencia";
+"advanced.field.structured_ref.info" = "ISO 11649 RF referencia veriteľa (voliteľné). Používa sa na automatické párovanie platieb. Príklad: RF18539007547034";
+"advanced.field.unstructured" = "Neštruktúrovaný popis";
+"advanced.field.unstructured.info" = "Voľný text referencie platby (max. 140 znakov). Táto správa sa zobrazuje na bankovom výpise.";
+"advanced.field.beneficiary_info" = "Informácie o príjemcovi";
+"advanced.field.beneficiary_info.info" = "Doplňujúce informácie od príjemcu platcovi (max. 70 znakov). Používa sa zriedka.";
+"advanced.field.beneficiary_info.placeholder" = "Ďakujeme za vašu platbu";
+"advanced.chars_count" = "%d/%d znakov";
+"advanced.info.title" = "Informácie";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "QR kód";
+"qr.button.done" = "Hotovo";
+"qr.scan_hint" = "Naskenujte svojou bankovou aplikáciou";
+"qr.section.details" = "Podrobnosti platby";
+"qr.label.recipient" = "Príjemca";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Suma";
+"qr.label.reference" = "Referencia";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Zdieľať QR kód";
+"qr.button.copy_epc" = "Kopírovať EPC reťazec";
+"qr.alert.copied.title" = "Skopírované!";
+"qr.alert.copied.message" = "EPC reťazec skopírovaný do schránky";
+"qr.validation.title" = "Chyby overenia";
+
+/* DraftsListView */
+"drafts.title" = "Uložené koncepty";
+"drafts.empty.title" = "Žiadne uložené koncepty";
+"drafts.empty.subtitle" = "Uložte platobné údaje na rýchle vytváranie QR kódov neskôr";
+"drafts.swipe.delete" = "Vymazať";
+"drafts.swipe.qrcode" = "QR kód";
+"drafts.row.updated" = "Aktualizované %@";
+
+/* EditDraftView */
+"edit.title" = "Upraviť koncept";
+"edit.button.cancel" = "Zrušiť";
+"edit.button.save" = "Uložiť";
+"edit.section.name" = "Názov konceptu";
+"edit.section.details" = "Podrobnosti platby";
+"edit.field.draft_name" = "Názov konceptu";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Meno príjemcu";
+"edit.field.amount" = "Suma (voliteľné)";
+"edit.field.reference" = "Referencia platby";
+"edit.button.advanced" = "Rozšírené nastavenia";
+"edit.button.generate" = "Generovať QR kód";
+"edit.button.save_as_new" = "Uložiť ako nový návrh";
+"edit.alert.save_new.title" = "Uložiť ako nový návrh";
+"edit.alert.save_new.message" = "Zadajte názov pre nový návrh";
+"edit.alert.save_new.placeholder" = "Názov návrhu";
+"drafts.section.folders" = "Priečinky";
+"drafts.section.drafts" = "Návrhy";
+"drafts.folder.new_title" = "Nový priečinok";
+"drafts.folder.new_placeholder" = "Názov priečinka";
+"drafts.folder.new_message" = "Zadajte názov pre nový priečinok";
+"drafts.folder.draft_count" = "%d návrh(ov)";
+"drafts.folder.delete_title" = "Odstrániť priečinok";
+"drafts.folder.delete_message" = "Návrhy v tomto priečinku budú presunuté do hlavného zoznamu";
+"drafts.folder.delete_confirm" = "Odstrániť";
+"drafts.folder.rename_title" = "Premenovať priečinok";
+"drafts.folder.rename" = "Premenovať";
+"drafts.swipe.move" = "Presunúť";
+"drafts.move.title" = "Presunúť do priečinka";
+"drafts.move.no_folder" = "Bez priečinka";
+"drafts.search.prompt" = "Hľadať návrhy";
+"drafts.search.no_results" = "Nenašli sa žiadne návrhy";

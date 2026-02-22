@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Cruthaigh";
+"tab.drafts" = "Dréachtaí";
+
+/* SimplePaymentView */
+"simple.title" = "Cruthaigh íocaíocht";
+"simple.header.subtitle" = "Cruthaigh cóid QR d'íocaíochtaí SEPA";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Suim sheiceála IBAN neamhbhailí";
+"simple.field.recipient" = "Ainm an fhaighteora";
+"simple.field.recipient.placeholder" = "Seán Ó Briain";
+"simple.field.amount" = "Méid (roghnach)";
+"simple.field.reference" = "Tagairt íocaíochta (roghnach)";
+"simple.field.reference.placeholder" = "Sonrasc 12345";
+"simple.button.generate" = "Gin cód QR";
+"simple.button.advanced" = "Casta";
+"simple.button.save" = "Sábháil dréacht";
+"simple.alert.save.title" = "Sábháil dréacht";
+"simple.alert.save.message" = "Cuir ainm leis an dréacht seo";
+"simple.alert.save.placeholder" = "Ainm dréachta";
+"simple.alert.save.cancel" = "Cealaigh";
+"simple.alert.save.confirm" = "Sábháil";
+"simple.draft.default_name" = "Íocaíocht chuig %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Socruithe casta";
+"advanced.button.done" = "Déanta";
+"advanced.section.technical" = "Réimsí teicniúla";
+"advanced.section.technical.footer" = "Tá na réimsí seo socraithe do luachanna caighdeánacha de réir shonraíocht EPC";
+"advanced.section.bank" = "Faisnéis bainc";
+"advanced.section.purpose" = "Cuspóir íocaíochta";
+"advanced.section.references" = "Tagairtí íocaíochta";
+"advanced.section.references.footer" = "Nóta: Úsáid ceachtar tagairt struchtúrtha NÓ cur síos neamhstruchtúrtha, ní an dá cheann";
+"advanced.section.additional" = "Faisnéis bhreise";
+"advanced.field.servicetag" = "Clib seirbhíse";
+"advanced.field.servicetag.info" = "'BCD' i gcónaí do chóid QR EPC";
+"advanced.field.version" = "Leagan";
+"advanced.field.version.info" = "Leagan cód QR EPC, '002' de ghnáth";
+"advanced.field.charset" = "Tacar carachtar";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Aitheantúchán";
+"advanced.field.identification.info" = "'SCT' = Aistriú creidmheasa SEPA";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Cód aitheantais bainc (roghnach). Is féidir é a fhágáil folamh d'íocaíochtaí SEPA laistigh den tír chéanna.";
+"advanced.field.purpose_code" = "Cód cuspóra";
+"advanced.field.purpose_code.info" = "Cód cuspóra SEPA 4 charachtar (roghnach). Samplaí: SALA (Tuarastal), PENS (Pinsean), SUPP (Íocaíocht soláthróra)";
+"advanced.field.structured_ref" = "Tagairt struchtúrtha";
+"advanced.field.structured_ref.info" = "Tagairt creidiúnaí RF ISO 11649 (roghnach). Úsáidtear é le haghaidh réiteach íocaíochta uathoibríoch. Sampla: RF18539007547034";
+"advanced.field.unstructured" = "Cur síos neamhstruchtúrtha";
+"advanced.field.unstructured.info" = "Tagairt íocaíochta téacs saor (uasmhéid 140 carachtar). Is é seo an teachtaireacht a fheictear ar an ráiteas bainc.";
+"advanced.field.beneficiary_info" = "Faisnéis faighteora";
+"advanced.field.beneficiary_info.info" = "Faisnéis bhreise ón bhfaighteoir chuig an íocóir (uasmhéid 70 carachtar). Úsáidtear go hannamh.";
+"advanced.field.beneficiary_info.placeholder" = "Go raibh maith agat as d'íocaíocht";
+"advanced.chars_count" = "%d/%d carachtar";
+"advanced.info.title" = "Faisnéis";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "Cód QR";
+"qr.button.done" = "Déanta";
+"qr.scan_hint" = "Scan le d'aip bhainc";
+"qr.section.details" = "Sonraí íocaíochta";
+"qr.label.recipient" = "Faighteoir";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Méid";
+"qr.label.reference" = "Tagairt";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Comhroinn cód QR";
+"qr.button.copy_epc" = "Cóipeáil teaghrán EPC";
+"qr.alert.copied.title" = "Cóipeáilte!";
+"qr.alert.copied.message" = "Teaghrán EPC cóipeáilte chuig an gearrthaisce";
+"qr.validation.title" = "Earráidí bailíochtaithe";
+
+/* DraftsListView */
+"drafts.title" = "Dréachtaí sábháilte";
+"drafts.empty.title" = "Níl aon dréachtaí sábháilte";
+"drafts.empty.subtitle" = "Sábháil sonraí íocaíochta chun cóid QR a chruthú go tapa níos déanaí";
+"drafts.swipe.delete" = "Scrios";
+"drafts.swipe.qrcode" = "Cód QR";
+"drafts.row.updated" = "Nuashonraithe %@";
+
+/* EditDraftView */
+"edit.title" = "Cuir dréacht in eagar";
+"edit.button.cancel" = "Cealaigh";
+"edit.button.save" = "Sábháil";
+"edit.section.name" = "Ainm dréachta";
+"edit.section.details" = "Sonraí íocaíochta";
+"edit.field.draft_name" = "Ainm dréachta";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Ainm an fhaighteora";
+"edit.field.amount" = "Méid (roghnach)";
+"edit.field.reference" = "Tagairt íocaíochta";
+"edit.button.advanced" = "Socruithe casta";
+"edit.button.generate" = "Gin cód QR";
+"edit.button.save_as_new" = "Sábháil mar dhréacht nua";
+"edit.alert.save_new.title" = "Sábháil mar dhréacht nua";
+"edit.alert.save_new.message" = "Iontráil ainm don dréacht nua";
+"edit.alert.save_new.placeholder" = "Ainm an dréachta";
+"drafts.section.folders" = "Fillteáin";
+"drafts.section.drafts" = "Dréachtaí";
+"drafts.folder.new_title" = "Fillteán Nua";
+"drafts.folder.new_placeholder" = "Ainm an Fhillteáin";
+"drafts.folder.new_message" = "Iontráil ainm don fillteán nua";
+"drafts.folder.draft_count" = "%d dréacht(a)";
+"drafts.folder.delete_title" = "Scrios Fillteán";
+"drafts.folder.delete_message" = "Bogfar dréachtaí sa fillteán seo chuig an bpríomhliosta";
+"drafts.folder.delete_confirm" = "Scrios";
+"drafts.folder.rename_title" = "Athainmnigh Fillteán";
+"drafts.folder.rename" = "Athainmnigh";
+"drafts.swipe.move" = "Bog";
+"drafts.move.title" = "Bog go Fillteán";
+"drafts.move.no_folder" = "Gan Fillteán";
+"drafts.search.prompt" = "Cuardaigh dréachtaí";
+"drafts.search.no_results" = "Níor aimsíodh dréachtaí";

@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Δημιουργία";
+"tab.drafts" = "Πρόχειρα";
+
+/* SimplePaymentView */
+"simple.title" = "Δημιουργία πληρωμής";
+"simple.header.subtitle" = "Δημιουργήστε QR κωδικούς για πληρωμές SEPA";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Μη έγκυρο άθροισμα ελέγχου IBAN";
+"simple.field.recipient" = "Όνομα δικαιούχου";
+"simple.field.recipient.placeholder" = "Γιάννης Παπαδόπουλος";
+"simple.field.amount" = "Ποσό (προαιρετικό)";
+"simple.field.reference" = "Αιτιολογία πληρωμής (προαιρετικό)";
+"simple.field.reference.placeholder" = "Τιμολόγιο 12345";
+"simple.button.generate" = "Δημιουργία QR κωδικού";
+"simple.button.advanced" = "Σύνθετα";
+"simple.button.save" = "Αποθήκευση πρόχειρου";
+"simple.alert.save.title" = "Αποθήκευση πρόχειρου";
+"simple.alert.save.message" = "Εισάγετε ένα όνομα για αυτό το πρόχειρο";
+"simple.alert.save.placeholder" = "Όνομα πρόχειρου";
+"simple.alert.save.cancel" = "Ακύρωση";
+"simple.alert.save.confirm" = "Αποθήκευση";
+"simple.draft.default_name" = "Πληρωμή στον %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Σύνθετες ρυθμίσεις";
+"advanced.button.done" = "Τέλος";
+"advanced.section.technical" = "Τεχνικά πεδία";
+"advanced.section.technical.footer" = "Αυτά τα πεδία έχουν οριστεί σε τυπικές τιμές σύμφωνα με την προδιαγραφή EPC";
+"advanced.section.bank" = "Τραπεζικές πληροφορίες";
+"advanced.section.purpose" = "Σκοπός πληρωμής";
+"advanced.section.references" = "Αναφορές πληρωμής";
+"advanced.section.references.footer" = "Σημείωση: Χρησιμοποιήστε είτε δομημένη αναφορά ΕΙΤΕ αδόμητη περιγραφή, όχι και τα δύο";
+"advanced.section.additional" = "Πρόσθετες πληροφορίες";
+"advanced.field.servicetag" = "Ετικέτα υπηρεσίας";
+"advanced.field.servicetag.info" = "Πάντα 'BCD' για QR κωδικούς EPC";
+"advanced.field.version" = "Έκδοση";
+"advanced.field.version.info" = "Έκδοση QR κωδικού EPC, συνήθως '002'";
+"advanced.field.charset" = "Σύνολο χαρακτήρων";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Αναγνώριση";
+"advanced.field.identification.info" = "'SCT' = Πίστωση SEPA";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Κωδικός αναγνώρισης τράπεζας (προαιρετικό). Μπορεί να παραμείνει κενό για πληρωμές SEPA εντός της ίδιας χώρας.";
+"advanced.field.purpose_code" = "Κωδικός σκοπού";
+"advanced.field.purpose_code.info" = "4-ψήφιος κωδικός σκοπού SEPA (προαιρετικό). Παραδείγματα: SALA (Μισθός), PENS (Σύνταξη), SUPP (Πληρωμή προμηθευτή)";
+"advanced.field.structured_ref" = "Δομημένη αναφορά";
+"advanced.field.structured_ref.info" = "Αναφορά πιστωτή RF ISO 11649 (προαιρετικό). Χρησιμοποιείται για αυτόματη αντιστοίχιση πληρωμών. Παράδειγμα: RF18539007547034";
+"advanced.field.unstructured" = "Αδόμητη περιγραφή";
+"advanced.field.unstructured.info" = "Ελεύθερο κείμενο αναφοράς πληρωμής (μέγ. 140 χαρακτήρες). Αυτό το μήνυμα εμφανίζεται στο τραπεζικό αντίγραφο.";
+"advanced.field.beneficiary_info" = "Πληροφορίες δικαιούχου";
+"advanced.field.beneficiary_info.info" = "Πρόσθετες πληροφορίες από δικαιούχο στον πληρωτή (μέγ. 70 χαρακτήρες). Χρησιμοποιείται σπάνια.";
+"advanced.field.beneficiary_info.placeholder" = "Ευχαριστούμε για την πληρωμή σας";
+"advanced.chars_count" = "%d/%d χαρακτήρες";
+"advanced.info.title" = "Πληροφορίες";
+"advanced.info.ok" = "ΟΚ";
+
+/* QRCodeView */
+"qr.title" = "QR κωδικός";
+"qr.button.done" = "Τέλος";
+"qr.scan_hint" = "Σαρώστε με την τραπεζική σας εφαρμογή";
+"qr.section.details" = "Λεπτομέρειες πληρωμής";
+"qr.label.recipient" = "Δικαιούχος";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Ποσό";
+"qr.label.reference" = "Αναφορά";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Κοινοποίηση QR κωδικού";
+"qr.button.copy_epc" = "Αντιγραφή EPC συμβολοσειράς";
+"qr.alert.copied.title" = "Αντιγράφηκε!";
+"qr.alert.copied.message" = "Η EPC συμβολοσειρά αντιγράφηκε στο πρόχειρο";
+"qr.validation.title" = "Σφάλματα επαλήθευσης";
+
+/* DraftsListView */
+"drafts.title" = "Αποθηκευμένα πρόχειρα";
+"drafts.empty.title" = "Δεν υπάρχουν αποθηκευμένα πρόχειρα";
+"drafts.empty.subtitle" = "Αποθηκεύστε στοιχεία πληρωμής για γρήγορη δημιουργία QR κωδικών αργότερα";
+"drafts.swipe.delete" = "Διαγραφή";
+"drafts.swipe.qrcode" = "QR κωδικός";
+"drafts.row.updated" = "Ενημερώθηκε %@";
+
+/* EditDraftView */
+"edit.title" = "Επεξεργασία πρόχειρου";
+"edit.button.cancel" = "Ακύρωση";
+"edit.button.save" = "Αποθήκευση";
+"edit.section.name" = "Όνομα πρόχειρου";
+"edit.section.details" = "Λεπτομέρειες πληρωμής";
+"edit.field.draft_name" = "Όνομα πρόχειρου";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Όνομα δικαιούχου";
+"edit.field.amount" = "Ποσό (προαιρετικό)";
+"edit.field.reference" = "Αιτιολογία πληρωμής";
+"edit.button.advanced" = "Σύνθετες ρυθμίσεις";
+"edit.button.generate" = "Δημιουργία QR κωδικού";
+"edit.button.save_as_new" = "Αποθήκευση ως νέο προσχέδιο";
+"edit.alert.save_new.title" = "Αποθήκευση ως νέο προσχέδιο";
+"edit.alert.save_new.message" = "Εισάγετε ένα όνομα για το νέο προσχέδιο";
+"edit.alert.save_new.placeholder" = "Όνομα προσχεδίου";
+"drafts.section.folders" = "Φάκελοι";
+"drafts.section.drafts" = "Προσχέδια";
+"drafts.folder.new_title" = "Νέος φάκελος";
+"drafts.folder.new_placeholder" = "Όνομα φακέλου";
+"drafts.folder.new_message" = "Εισάγετε ένα όνομα για τον νέο φάκελο";
+"drafts.folder.draft_count" = "%d προσχέδιο/α";
+"drafts.folder.delete_title" = "Διαγραφή φακέλου";
+"drafts.folder.delete_message" = "Τα προσχέδια αυτού του φακέλου θα μεταφερθούν στην κύρια λίστα";
+"drafts.folder.delete_confirm" = "Διαγραφή";
+"drafts.folder.rename_title" = "Μετονομασία φακέλου";
+"drafts.folder.rename" = "Μετονομασία";
+"drafts.swipe.move" = "Μετακίνηση";
+"drafts.move.title" = "Μετακίνηση σε φάκελο";
+"drafts.move.no_folder" = "Χωρίς φάκελο";
+"drafts.search.prompt" = "Αναζήτηση προσχεδίων";
+"drafts.search.no_results" = "Δεν βρέθηκαν προσχέδια";

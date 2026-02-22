@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Loo";
+"tab.drafts" = "Mustandid";
+
+/* SimplePaymentView */
+"simple.title" = "Loo makse";
+"simple.header.subtitle" = "Looge SEPA-maksete QR-koode";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Vigane IBAN kontrollsumma";
+"simple.field.recipient" = "Saaja nimi";
+"simple.field.recipient.placeholder" = "Jaan Tamm";
+"simple.field.amount" = "Summa (valikuline)";
+"simple.field.reference" = "Makse viide (valikuline)";
+"simple.field.reference.placeholder" = "Arve 12345";
+"simple.button.generate" = "Genereeri QR-kood";
+"simple.button.advanced" = "Täpsem";
+"simple.button.save" = "Salvesta mustand";
+"simple.alert.save.title" = "Salvesta mustand";
+"simple.alert.save.message" = "Sisestage selle mustandi nimi";
+"simple.alert.save.placeholder" = "Mustandi nimi";
+"simple.alert.save.cancel" = "Tühista";
+"simple.alert.save.confirm" = "Salvesta";
+"simple.draft.default_name" = "Makse saajale %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Täpsemad seaded";
+"advanced.button.done" = "Valmis";
+"advanced.section.technical" = "Tehnilised väljad";
+"advanced.section.technical.footer" = "Need väljad on seatud standardväärtustele vastavalt EPC spetsifikatsioonile";
+"advanced.section.bank" = "Panga andmed";
+"advanced.section.purpose" = "Makse eesmärk";
+"advanced.section.references" = "Makse viited";
+"advanced.section.references.footer" = "Märkus: Kasutage kas struktureeritud viidet VÕI struktureerimata kirjeldust, mitte mõlemat";
+"advanced.section.additional" = "Lisainfo";
+"advanced.field.servicetag" = "Teenuse silt";
+"advanced.field.servicetag.info" = "EPC QR-koodide jaoks alati 'BCD'";
+"advanced.field.version" = "Versioon";
+"advanced.field.version.info" = "EPC QR-koodi versioon, tavaliselt '002'";
+"advanced.field.charset" = "Märgistik";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identifikaator";
+"advanced.field.identification.info" = "'SCT' = SEPA krediidiülekanne";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Panga identifitseerimiskood (valikuline). Võib jätta tühjaks SEPA maksete puhul samas riigis.";
+"advanced.field.purpose_code" = "Eesmärgi kood";
+"advanced.field.purpose_code.info" = "4-tähemärgiline SEPA eesmärgikood (valikuline). Näited: SALA (Palk), PENS (Pension), SUPP (Tarnijamakse)";
+"advanced.field.structured_ref" = "Struktureeritud viide";
+"advanced.field.structured_ref.info" = "ISO 11649 RF võlausaldaja viide (valikuline). Kasutatakse automaatseks makse sobitamiseks. Näide: RF18539007547034";
+"advanced.field.unstructured" = "Struktureerimata kirjeldus";
+"advanced.field.unstructured.info" = "Vabateksti makse viide (maks. 140 tähemärki). See sõnum ilmub pangaväljavõttele.";
+"advanced.field.beneficiary_info" = "Saaja teave";
+"advanced.field.beneficiary_info.info" = "Lisateave saajalt maksja jaoks (maks. 70 tähemärki). Kasutatakse harva.";
+"advanced.field.beneficiary_info.placeholder" = "Täname makse eest";
+"advanced.chars_count" = "%d/%d tähemärki";
+"advanced.info.title" = "Teave";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "QR-kood";
+"qr.button.done" = "Valmis";
+"qr.scan_hint" = "Skaneerige oma pangaäpiga";
+"qr.section.details" = "Makse andmed";
+"qr.label.recipient" = "Saaja";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Summa";
+"qr.label.reference" = "Viide";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Jaga QR-koodi";
+"qr.button.copy_epc" = "Kopeeri EPC string";
+"qr.alert.copied.title" = "Kopeeritud!";
+"qr.alert.copied.message" = "EPC string kopeeriti lõikelauale";
+"qr.validation.title" = "Valideerimise vead";
+
+/* DraftsListView */
+"drafts.title" = "Salvestatud mustandid";
+"drafts.empty.title" = "Salvestatud mustandeid pole";
+"drafts.empty.subtitle" = "Salvestage makseandmed, et luua hiljem kiiresti QR-koode";
+"drafts.swipe.delete" = "Kustuta";
+"drafts.swipe.qrcode" = "QR-kood";
+"drafts.row.updated" = "Uuendatud %@";
+
+/* EditDraftView */
+"edit.title" = "Muuda mustandit";
+"edit.button.cancel" = "Tühista";
+"edit.button.save" = "Salvesta";
+"edit.section.name" = "Mustandi nimi";
+"edit.section.details" = "Makse andmed";
+"edit.field.draft_name" = "Mustandi nimi";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Saaja nimi";
+"edit.field.amount" = "Summa (valikuline)";
+"edit.field.reference" = "Makse viide";
+"edit.button.advanced" = "Täpsemad seaded";
+"edit.button.generate" = "Genereeri QR-kood";
+"edit.button.save_as_new" = "Salvesta uue mustandina";
+"edit.alert.save_new.title" = "Salvesta uue mustandina";
+"edit.alert.save_new.message" = "Sisestage uue mustandi nimi";
+"edit.alert.save_new.placeholder" = "Mustandi nimi";
+"drafts.section.folders" = "Kaustad";
+"drafts.section.drafts" = "Mustandid";
+"drafts.folder.new_title" = "Uus kaust";
+"drafts.folder.new_placeholder" = "Kausta nimi";
+"drafts.folder.new_message" = "Sisestage uue kausta nimi";
+"drafts.folder.draft_count" = "%d mustand(it)";
+"drafts.folder.delete_title" = "Kustuta kaust";
+"drafts.folder.delete_message" = "Selles kaustas olevad mustandid teisaldatakse põhiloendiisse";
+"drafts.folder.delete_confirm" = "Kustuta";
+"drafts.folder.rename_title" = "Nimeta kaust ümber";
+"drafts.folder.rename" = "Nimeta ümber";
+"drafts.swipe.move" = "Teisalda";
+"drafts.move.title" = "Teisalda kausta";
+"drafts.move.no_folder" = "Ilma kaustata";
+"drafts.search.prompt" = "Otsi mustandeid";
+"drafts.search.no_results" = "Mustandeid ei leitud";

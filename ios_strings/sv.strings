@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Skapa";
+"tab.drafts" = "Utkast";
+
+/* SimplePaymentView */
+"simple.title" = "Skapa betalning";
+"simple.header.subtitle" = "Skapa QR-koder för SEPA-betalningar";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Ogiltig IBAN-kontrollsumma";
+"simple.field.recipient" = "Mottagarens namn";
+"simple.field.recipient.placeholder" = "Erik Andersson";
+"simple.field.amount" = "Belopp (valfritt)";
+"simple.field.reference" = "Betalningsreferens (valfritt)";
+"simple.field.reference.placeholder" = "Faktura 12345";
+"simple.button.generate" = "Generera QR-kod";
+"simple.button.advanced" = "Avancerat";
+"simple.button.save" = "Spara utkast";
+"simple.alert.save.title" = "Spara utkast";
+"simple.alert.save.message" = "Ange ett namn för detta utkast";
+"simple.alert.save.placeholder" = "Utkastnamn";
+"simple.alert.save.cancel" = "Avbryt";
+"simple.alert.save.confirm" = "Spara";
+"simple.draft.default_name" = "Betalning till %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Avancerade inställningar";
+"advanced.button.done" = "Klar";
+"advanced.section.technical" = "Tekniska fält";
+"advanced.section.technical.footer" = "Dessa fält är inställda på standardvärden enligt EPC-specifikationen";
+"advanced.section.bank" = "Bankinformation";
+"advanced.section.purpose" = "Betalningssyfte";
+"advanced.section.references" = "Betalningsreferenser";
+"advanced.section.references.footer" = "Obs: Använd antingen strukturerad referens ELLER ostrukturerad beskrivning, inte båda";
+"advanced.section.additional" = "Ytterligare information";
+"advanced.field.servicetag" = "Tjänstetag";
+"advanced.field.servicetag.info" = "Alltid 'BCD' för EPC QR-koder";
+"advanced.field.version" = "Version";
+"advanced.field.version.info" = "EPC QR-kodversion, vanligtvis '002'";
+"advanced.field.charset" = "Teckenuppsättning";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identifikation";
+"advanced.field.identification.info" = "'SCT' = SEPA-kreditöverföring";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Bankidentifieringskod (valfritt). Kan lämnas tomt för SEPA-betalningar inom samma land.";
+"advanced.field.purpose_code" = "Syfteskod";
+"advanced.field.purpose_code.info" = "4-teckens SEPA-syfteskod (valfritt). Exempel: SALA (Lön), PENS (Pension), SUPP (Leverantörsbetalning)";
+"advanced.field.structured_ref" = "Strukturerad referens";
+"advanced.field.structured_ref.info" = "ISO 11649 RF-fordringsägarreferens (valfritt). Används för automatisk betalningsavstämning. Exempel: RF18539007547034";
+"advanced.field.unstructured" = "Ostrukturerad beskrivning";
+"advanced.field.unstructured.info" = "Fritextbetalningsreferens (max. 140 tecken). Det här meddelandet visas på kontoutdraget.";
+"advanced.field.beneficiary_info" = "Mottagarinformation";
+"advanced.field.beneficiary_info.info" = "Ytterligare information från mottagare till betalare (max. 70 tecken). Används sällan.";
+"advanced.field.beneficiary_info.placeholder" = "Tack för din betalning";
+"advanced.chars_count" = "%d/%d tecken";
+"advanced.info.title" = "Information";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "QR-kod";
+"qr.button.done" = "Klar";
+"qr.scan_hint" = "Skanna med din bankapp";
+"qr.section.details" = "Betalningsdetaljer";
+"qr.label.recipient" = "Mottagare";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Belopp";
+"qr.label.reference" = "Referens";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Dela QR-kod";
+"qr.button.copy_epc" = "Kopiera EPC-sträng";
+"qr.alert.copied.title" = "Kopierat!";
+"qr.alert.copied.message" = "EPC-sträng kopierad till urklipp";
+"qr.validation.title" = "Valideringsfel";
+
+/* DraftsListView */
+"drafts.title" = "Sparade utkast";
+"drafts.empty.title" = "Inga sparade utkast";
+"drafts.empty.subtitle" = "Spara betalningsuppgifter för att snabbt skapa QR-koder senare";
+"drafts.swipe.delete" = "Radera";
+"drafts.swipe.qrcode" = "QR-kod";
+"drafts.row.updated" = "Uppdaterad %@";
+
+/* EditDraftView */
+"edit.title" = "Redigera utkast";
+"edit.button.cancel" = "Avbryt";
+"edit.button.save" = "Spara";
+"edit.section.name" = "Utkastnamn";
+"edit.section.details" = "Betalningsdetaljer";
+"edit.field.draft_name" = "Utkastnamn";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Mottagarens namn";
+"edit.field.amount" = "Belopp (valfritt)";
+"edit.field.reference" = "Betalningsreferens";
+"edit.button.advanced" = "Avancerade inställningar";
+"edit.button.generate" = "Generera QR-kod";
+"edit.button.save_as_new" = "Spara som nytt utkast";
+"edit.alert.save_new.title" = "Spara som nytt utkast";
+"edit.alert.save_new.message" = "Ange ett namn för det nya utkastet";
+"edit.alert.save_new.placeholder" = "Utkastets namn";
+"drafts.section.folders" = "Mappar";
+"drafts.section.drafts" = "Utkast";
+"drafts.folder.new_title" = "Ny mapp";
+"drafts.folder.new_placeholder" = "Mappens namn";
+"drafts.folder.new_message" = "Ange ett namn för den nya mappen";
+"drafts.folder.draft_count" = "%d utkast";
+"drafts.folder.delete_title" = "Ta bort mapp";
+"drafts.folder.delete_message" = "Utkast i den här mappen flyttas till huvudlistan";
+"drafts.folder.delete_confirm" = "Ta bort";
+"drafts.folder.rename_title" = "Byt namn på mapp";
+"drafts.folder.rename" = "Byt namn";
+"drafts.swipe.move" = "Flytta";
+"drafts.move.title" = "Flytta till mapp";
+"drafts.move.no_folder" = "Ingen mapp";
+"drafts.search.prompt" = "Sök utkast";
+"drafts.search.no_results" = "Inga utkast hittades";

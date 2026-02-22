@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Buat";
+"tab.drafts" = "Draf";
+
+/* SimplePaymentView */
+"simple.title" = "Buat Pembayaran";
+"simple.header.subtitle" = "Buat kode QR pembayaran SEPA";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Checksum IBAN tidak valid";
+"simple.field.recipient" = "Nama Penerima";
+"simple.field.recipient.placeholder" = "Max Mustermann";
+"simple.field.amount" = "Jumlah (Opsional)";
+"simple.field.reference" = "Referensi Pembayaran (Opsional)";
+"simple.field.reference.placeholder" = "Faktur 12345";
+"simple.button.generate" = "Buat Kode QR";
+"simple.button.advanced" = "Lanjutan";
+"simple.button.save" = "Simpan Draf";
+"simple.alert.save.title" = "Simpan Draf";
+"simple.alert.save.message" = "Masukkan nama untuk draf ini";
+"simple.alert.save.placeholder" = "Nama Draf";
+"simple.alert.save.cancel" = "Batal";
+"simple.alert.save.confirm" = "Simpan";
+"simple.draft.default_name" = "Pembayaran ke %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Pengaturan Lanjutan";
+"advanced.button.done" = "Selesai";
+"advanced.section.technical" = "Bidang Teknis";
+"advanced.section.technical.footer" = "Bidang ini diatur ke nilai standar sesuai spesifikasi EPC";
+"advanced.section.bank" = "Informasi Bank";
+"advanced.section.purpose" = "Tujuan Pembayaran";
+"advanced.section.references" = "Referensi Pembayaran";
+"advanced.section.references.footer" = "Catatan: Gunakan referensi terstruktur ATAU remitansi tidak terstruktur, bukan keduanya";
+"advanced.section.additional" = "Informasi Tambahan";
+"advanced.field.servicetag" = "Tag Layanan";
+"advanced.field.servicetag.info" = "Selalu 'BCD' untuk kode QR EPC";
+"advanced.field.version" = "Versi";
+"advanced.field.version.info" = "Versi kode QR EPC, biasanya '002'";
+"advanced.field.charset" = "Set Karakter";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identifikasi";
+"advanced.field.identification.info" = "'SCT' = Transfer Kredit SEPA";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Kode Identifikasi Bank (opsional). Dapat dikosongkan untuk pembayaran SEPA dalam negara yang sama.";
+"advanced.field.purpose_code" = "Kode Tujuan";
+"advanced.field.purpose_code.info" = "Kode tujuan SEPA 4 karakter (opsional). Contoh: SALA (Gaji), PENS (Pensiun), SUPP (Pembayaran Pemasok)";
+"advanced.field.structured_ref" = "Referensi Terstruktur";
+"advanced.field.structured_ref.info" = "Referensi Kreditor ISO 11649 RF (opsional). Digunakan untuk rekonsiliasi pembayaran otomatis. Contoh: RF18539007547034";
+"advanced.field.unstructured" = "Remitansi Tidak Terstruktur";
+"advanced.field.unstructured.info" = "Referensi pembayaran teks bebas (maks 140 karakter). Ini adalah pesan yang muncul di rekening koran bank.";
+"advanced.field.beneficiary_info" = "Informasi Penerima";
+"advanced.field.beneficiary_info.info" = "Informasi tambahan dari penerima ke pembayar (maks 70 karakter). Jarang digunakan.";
+"advanced.field.beneficiary_info.placeholder" = "Terima kasih atas pembayaran Anda";
+"advanced.chars_count" = "%d/%d karakter";
+"advanced.info.title" = "Informasi";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "Kode QR";
+"qr.button.done" = "Selesai";
+"qr.scan_hint" = "Pindai dengan aplikasi perbankan Anda";
+"qr.section.details" = "Detail Pembayaran";
+"qr.label.recipient" = "Penerima";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Jumlah";
+"qr.label.reference" = "Referensi";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Bagikan Kode QR";
+"qr.button.copy_epc" = "Salin String EPC";
+"qr.alert.copied.title" = "Tersalin!";
+"qr.alert.copied.message" = "String EPC disalin ke clipboard";
+"qr.validation.title" = "Kesalahan Validasi";
+
+/* DraftsListView */
+"drafts.title" = "Draf Tersimpan";
+"drafts.empty.title" = "Tidak Ada Draf Tersimpan";
+"drafts.empty.subtitle" = "Simpan detail pembayaran untuk membuat kode QR dengan cepat nanti";
+"drafts.swipe.delete" = "Hapus";
+"drafts.swipe.qrcode" = "Kode QR";
+"drafts.row.updated" = "Diperbarui %@";
+
+/* EditDraftView */
+"edit.title" = "Edit Draf";
+"edit.button.cancel" = "Batal";
+"edit.button.save" = "Simpan";
+"edit.section.name" = "Nama Draf";
+"edit.section.details" = "Detail Pembayaran";
+"edit.field.draft_name" = "Nama Draf";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Nama Penerima";
+"edit.field.amount" = "Jumlah (Opsional)";
+"edit.field.reference" = "Referensi Pembayaran";
+"edit.button.advanced" = "Pengaturan Lanjutan";
+"edit.button.generate" = "Buat Kode QR";
+"edit.button.save_as_new" = "Simpan sebagai Draf Baru";
+"edit.alert.save_new.title" = "Simpan sebagai Draf Baru";
+"edit.alert.save_new.message" = "Masukkan nama untuk draf baru";
+"edit.alert.save_new.placeholder" = "Nama Draf";
+"drafts.section.folders" = "Folder";
+"drafts.section.drafts" = "Draf";
+"drafts.folder.new_title" = "Folder Baru";
+"drafts.folder.new_placeholder" = "Nama Folder";
+"drafts.folder.new_message" = "Masukkan nama untuk folder baru";
+"drafts.folder.draft_count" = "%d draf";
+"drafts.folder.delete_title" = "Hapus Folder";
+"drafts.folder.delete_message" = "Draf dalam folder ini akan dipindahkan ke daftar utama";
+"drafts.folder.delete_confirm" = "Hapus";
+"drafts.folder.rename_title" = "Ganti Nama Folder";
+"drafts.folder.rename" = "Ganti Nama";
+"drafts.swipe.move" = "Pindahkan";
+"drafts.move.title" = "Pindahkan ke Folder";
+"drafts.move.no_folder" = "Tanpa Folder";
+"drafts.search.prompt" = "Cari draf";
+"drafts.search.no_results" = "Tidak ada draf ditemukan";

@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Създай";
+"tab.drafts" = "Чернови";
+
+/* SimplePaymentView */
+"simple.title" = "Създай плащане";
+"simple.header.subtitle" = "Създавайте QR кодове за SEPA плащания";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Невалидна контролна сума на IBAN";
+"simple.field.recipient" = "Име на получателя";
+"simple.field.recipient.placeholder" = "Иван Иванов";
+"simple.field.amount" = "Сума (по избор)";
+"simple.field.reference" = "Референция на плащането (по избор)";
+"simple.field.reference.placeholder" = "Фактура 12345";
+"simple.button.generate" = "Генерирай QR код";
+"simple.button.advanced" = "Разширено";
+"simple.button.save" = "Запази черновата";
+"simple.alert.save.title" = "Запази черновата";
+"simple.alert.save.message" = "Въведете име за тази чернова";
+"simple.alert.save.placeholder" = "Име на черновата";
+"simple.alert.save.cancel" = "Отказ";
+"simple.alert.save.confirm" = "Запази";
+"simple.draft.default_name" = "Плащане към %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Разширени настройки";
+"advanced.button.done" = "Готово";
+"advanced.section.technical" = "Технически полета";
+"advanced.section.technical.footer" = "Тези полета са зададени на стандартни стойности съгласно спецификацията на EPC";
+"advanced.section.bank" = "Банкова информация";
+"advanced.section.purpose" = "Цел на плащането";
+"advanced.section.references" = "Референции на плащането";
+"advanced.section.references.footer" = "Забележка: Използвайте или структурирана референция, ИЛИ неструктурирано описание, но не двете";
+"advanced.section.additional" = "Допълнителна информация";
+"advanced.field.servicetag" = "Сервизен таг";
+"advanced.field.servicetag.info" = "Винаги 'BCD' за EPC QR кодове";
+"advanced.field.version" = "Версия";
+"advanced.field.version.info" = "Версия на EPC QR кода, обикновено '002'";
+"advanced.field.charset" = "Набор от символи";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Идентификация";
+"advanced.field.identification.info" = "'SCT' = SEPA кредитен превод";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Банков идентификационен код (по избор). Може да се остави празен за SEPA плащания в рамките на една и съща страна.";
+"advanced.field.purpose_code" = "Код на целта";
+"advanced.field.purpose_code.info" = "4-символен SEPA код на целта (по избор). Примери: SALA (Заплата), PENS (Пенсия), SUPP (Плащане към доставчик)";
+"advanced.field.structured_ref" = "Структурирана референция";
+"advanced.field.structured_ref.info" = "ISO 11649 RF референция на кредитора (по избор). Използва се за автоматично съпоставяне на плащания. Пример: RF18539007547034";
+"advanced.field.unstructured" = "Неструктурирано описание";
+"advanced.field.unstructured.info" = "Свободен текст за референция на плащането (макс. 140 знака). Това е съобщението, което се появява в банковото извлечение.";
+"advanced.field.beneficiary_info" = "Информация за получателя";
+"advanced.field.beneficiary_info.info" = "Допълнителна информация от получателя към платеца (макс. 70 знака). Рядко се използва.";
+"advanced.field.beneficiary_info.placeholder" = "Благодарим ви за плащането";
+"advanced.chars_count" = "%d/%d знака";
+"advanced.info.title" = "Информация";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "QR код";
+"qr.button.done" = "Готово";
+"qr.scan_hint" = "Сканирайте с вашето банково приложение";
+"qr.section.details" = "Детайли на плащането";
+"qr.label.recipient" = "Получател";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Сума";
+"qr.label.reference" = "Референция";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Споделете QR кода";
+"qr.button.copy_epc" = "Копирай EPC низ";
+"qr.alert.copied.title" = "Копирано!";
+"qr.alert.copied.message" = "EPC низът е копиран в клипборда";
+"qr.validation.title" = "Грешки при валидация";
+
+/* DraftsListView */
+"drafts.title" = "Запазени чернови";
+"drafts.empty.title" = "Няма запазени чернови";
+"drafts.empty.subtitle" = "Запазете детайли за плащане, за да създавате QR кодове по-бързо по-късно";
+"drafts.swipe.delete" = "Изтрий";
+"drafts.swipe.qrcode" = "QR код";
+"drafts.row.updated" = "Актуализирано %@";
+
+/* EditDraftView */
+"edit.title" = "Редактирай черновата";
+"edit.button.cancel" = "Отказ";
+"edit.button.save" = "Запази";
+"edit.section.name" = "Име на черновата";
+"edit.section.details" = "Детайли на плащането";
+"edit.field.draft_name" = "Име на черновата";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Име на получателя";
+"edit.field.amount" = "Сума (по избор)";
+"edit.field.reference" = "Референция на плащането";
+"edit.button.advanced" = "Разширени настройки";
+"edit.button.generate" = "Генерирай QR код";
+"edit.button.save_as_new" = "Запази като нов черновик";
+"edit.alert.save_new.title" = "Запази като нов черновик";
+"edit.alert.save_new.message" = "Въведете име за новия черновик";
+"edit.alert.save_new.placeholder" = "Име на черновика";
+"drafts.section.folders" = "Папки";
+"drafts.section.drafts" = "Черновики";
+"drafts.folder.new_title" = "Нова папка";
+"drafts.folder.new_placeholder" = "Име на папката";
+"drafts.folder.new_message" = "Въведете име за новата папка";
+"drafts.folder.draft_count" = "%d черновик(а)";
+"drafts.folder.delete_title" = "Изтриване на папка";
+"drafts.folder.delete_message" = "Черновиците в тази папка ще бъдат преместени в основния списък";
+"drafts.folder.delete_confirm" = "Изтриване";
+"drafts.folder.rename_title" = "Преименуване на папка";
+"drafts.folder.rename" = "Преименуване";
+"drafts.swipe.move" = "Преместване";
+"drafts.move.title" = "Преместване в папка";
+"drafts.move.no_folder" = "Без папка";
+"drafts.search.prompt" = "Търсене на черновици";
+"drafts.search.no_results" = "Не са намерени черновици";

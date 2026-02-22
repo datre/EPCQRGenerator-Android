@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Luo";
+"tab.drafts" = "Luonnokset";
+
+/* SimplePaymentView */
+"simple.title" = "Luo maksu";
+"simple.header.subtitle" = "Luo QR-koodeja SEPA-maksuihin";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Virheellinen IBAN-tarkistussumma";
+"simple.field.recipient" = "Saajan nimi";
+"simple.field.recipient.placeholder" = "Matti Meikäläinen";
+"simple.field.amount" = "Summa (valinnainen)";
+"simple.field.reference" = "Maksuviite (valinnainen)";
+"simple.field.reference.placeholder" = "Lasku 12345";
+"simple.button.generate" = "Luo QR-koodi";
+"simple.button.advanced" = "Lisäasetukset";
+"simple.button.save" = "Tallenna luonnos";
+"simple.alert.save.title" = "Tallenna luonnos";
+"simple.alert.save.message" = "Anna tälle luonnokselle nimi";
+"simple.alert.save.placeholder" = "Luonnoksen nimi";
+"simple.alert.save.cancel" = "Peruuta";
+"simple.alert.save.confirm" = "Tallenna";
+"simple.draft.default_name" = "Maksu vastaanottajalle %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Lisäasetukset";
+"advanced.button.done" = "Valmis";
+"advanced.section.technical" = "Tekniset kentät";
+"advanced.section.technical.footer" = "Nämä kentät on asetettu vakioarvoihin EPC-määrityksen mukaisesti";
+"advanced.section.bank" = "Pankkitiedot";
+"advanced.section.purpose" = "Maksun tarkoitus";
+"advanced.section.references" = "Maksuviitteet";
+"advanced.section.references.footer" = "Huom: Käytä joko jäsenneltyä viitettä TAI jäsentämätöntä kuvausta, ei molempia";
+"advanced.section.additional" = "Lisätiedot";
+"advanced.field.servicetag" = "Palvelutunniste";
+"advanced.field.servicetag.info" = "Aina 'BCD' EPC QR-koodeille";
+"advanced.field.version" = "Versio";
+"advanced.field.version.info" = "EPC QR-koodin versio, yleensä '002'";
+"advanced.field.charset" = "Merkistö";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Tunniste";
+"advanced.field.identification.info" = "'SCT' = SEPA-tilisiirto";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Pankin tunnuskoodi (valinnainen). Voidaan jättää tyhjäksi saman maan sisäisille SEPA-maksuille.";
+"advanced.field.purpose_code" = "Tarkoituskoodi";
+"advanced.field.purpose_code.info" = "4-merkkinen SEPA-tarkoituskoodi (valinnainen). Esimerkkejä: SALA (Palkka), PENS (Eläke), SUPP (Toimittajamaksu)";
+"advanced.field.structured_ref" = "Jäsennelty viite";
+"advanced.field.structured_ref.info" = "ISO 11649 RF-velkojaviite (valinnainen). Käytetään automaattiseen maksutäsmäytykseen. Esimerkki: RF18539007547034";
+"advanced.field.unstructured" = "Jäsentämätön kuvaus";
+"advanced.field.unstructured.info" = "Vapaamuotoinen maksuviite (enintään 140 merkkiä). Tämä viesti näkyy tiliote.";
+"advanced.field.beneficiary_info" = "Saajan tiedot";
+"advanced.field.beneficiary_info.info" = "Lisätietoja saajalta maksajalle (enintään 70 merkkiä). Käytetään harvoin.";
+"advanced.field.beneficiary_info.placeholder" = "Kiitos maksustasi";
+"advanced.chars_count" = "%d/%d merkkiä";
+"advanced.info.title" = "Tietoa";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "QR-koodi";
+"qr.button.done" = "Valmis";
+"qr.scan_hint" = "Skannaa pankkisovelluksellasi";
+"qr.section.details" = "Maksutiedot";
+"qr.label.recipient" = "Saaja";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Summa";
+"qr.label.reference" = "Viite";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Jaa QR-koodi";
+"qr.button.copy_epc" = "Kopioi EPC-merkkijono";
+"qr.alert.copied.title" = "Kopioitu!";
+"qr.alert.copied.message" = "EPC-merkkijono kopioitu leikepöydälle";
+"qr.validation.title" = "Vahvistusvirheet";
+
+/* DraftsListView */
+"drafts.title" = "Tallennetut luonnokset";
+"drafts.empty.title" = "Ei tallennettuja luonnoksia";
+"drafts.empty.subtitle" = "Tallenna maksutiedot luodaksesi QR-koodeja nopeasti myöhemmin";
+"drafts.swipe.delete" = "Poista";
+"drafts.swipe.qrcode" = "QR-koodi";
+"drafts.row.updated" = "Päivitetty %@";
+
+/* EditDraftView */
+"edit.title" = "Muokkaa luonnosta";
+"edit.button.cancel" = "Peruuta";
+"edit.button.save" = "Tallenna";
+"edit.section.name" = "Luonnoksen nimi";
+"edit.section.details" = "Maksutiedot";
+"edit.field.draft_name" = "Luonnoksen nimi";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Saajan nimi";
+"edit.field.amount" = "Summa (valinnainen)";
+"edit.field.reference" = "Maksuviite";
+"edit.button.advanced" = "Lisäasetukset";
+"edit.button.generate" = "Luo QR-koodi";
+"edit.button.save_as_new" = "Tallenna uutena luonnoksena";
+"edit.alert.save_new.title" = "Tallenna uutena luonnoksena";
+"edit.alert.save_new.message" = "Anna uudelle luonnokselle nimi";
+"edit.alert.save_new.placeholder" = "Luonnoksen nimi";
+"drafts.section.folders" = "Kansiot";
+"drafts.section.drafts" = "Luonnokset";
+"drafts.folder.new_title" = "Uusi kansio";
+"drafts.folder.new_placeholder" = "Kansion nimi";
+"drafts.folder.new_message" = "Anna uudelle kansiolle nimi";
+"drafts.folder.draft_count" = "%d luonnos(ta)";
+"drafts.folder.delete_title" = "Poista kansio";
+"drafts.folder.delete_message" = "Tämän kansion luonnokset siirretään pääluetteloon";
+"drafts.folder.delete_confirm" = "Poista";
+"drafts.folder.rename_title" = "Nimeä kansio uudelleen";
+"drafts.folder.rename" = "Nimeä uudelleen";
+"drafts.swipe.move" = "Siirrä";
+"drafts.move.title" = "Siirrä kansioon";
+"drafts.move.no_folder" = "Ei kansiota";
+"drafts.search.prompt" = "Etsi luonnoksia";
+"drafts.search.no_results" = "Luonnoksia ei löydy";

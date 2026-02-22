@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Creare";
+"tab.drafts" = "Ciorne";
+
+/* SimplePaymentView */
+"simple.title" = "Creare plată";
+"simple.header.subtitle" = "Creați coduri QR pentru plăți SEPA";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Sumă de control IBAN invalidă";
+"simple.field.recipient" = "Numele beneficiarului";
+"simple.field.recipient.placeholder" = "Ion Popescu";
+"simple.field.amount" = "Sumă (opțional)";
+"simple.field.reference" = "Referință plată (opțional)";
+"simple.field.reference.placeholder" = "Factură 12345";
+"simple.button.generate" = "Generează cod QR";
+"simple.button.advanced" = "Avansat";
+"simple.button.save" = "Salvează ciornă";
+"simple.alert.save.title" = "Salvează ciornă";
+"simple.alert.save.message" = "Introduceți un nume pentru această ciornă";
+"simple.alert.save.placeholder" = "Numele ciornei";
+"simple.alert.save.cancel" = "Anulare";
+"simple.alert.save.confirm" = "Salvare";
+"simple.draft.default_name" = "Plată către %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Setări avansate";
+"advanced.button.done" = "Gata";
+"advanced.section.technical" = "Câmpuri tehnice";
+"advanced.section.technical.footer" = "Aceste câmpuri sunt setate la valori standard conform specificației EPC";
+"advanced.section.bank" = "Informații bancare";
+"advanced.section.purpose" = "Scopul plății";
+"advanced.section.references" = "Referințe plată";
+"advanced.section.references.footer" = "Notă: Utilizați fie referință structurată SAU descriere nestructurată, nu ambele";
+"advanced.section.additional" = "Informații suplimentare";
+"advanced.field.servicetag" = "Etichetă serviciu";
+"advanced.field.servicetag.info" = "Întotdeauna 'BCD' pentru codurile QR EPC";
+"advanced.field.version" = "Versiune";
+"advanced.field.version.info" = "Versiunea codului QR EPC, de obicei '002'";
+"advanced.field.charset" = "Set de caractere";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identificare";
+"advanced.field.identification.info" = "'SCT' = Transfer credit SEPA";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Codul de identificare al băncii (opțional). Poate fi lăsat gol pentru plăți SEPA în aceeași țară.";
+"advanced.field.purpose_code" = "Cod scop";
+"advanced.field.purpose_code.info" = "Cod scop SEPA de 4 caractere (opțional). Exemple: SALA (Salariu), PENS (Pensie), SUPP (Plată furnizor)";
+"advanced.field.structured_ref" = "Referință structurată";
+"advanced.field.structured_ref.info" = "Referință creditor RF ISO 11649 (opțional). Folosită pentru reconcilierea automată a plăților. Exemplu: RF18539007547034";
+"advanced.field.unstructured" = "Descriere nestructurată";
+"advanced.field.unstructured.info" = "Referință plată text liber (max. 140 caractere). Acest mesaj apare pe extrasul de cont.";
+"advanced.field.beneficiary_info" = "Informații beneficiar";
+"advanced.field.beneficiary_info.info" = "Informații suplimentare de la beneficiar către plătitor (max. 70 caractere). Rar folosit.";
+"advanced.field.beneficiary_info.placeholder" = "Vă mulțumim pentru plată";
+"advanced.chars_count" = "%d/%d caractere";
+"advanced.info.title" = "Informații";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "Cod QR";
+"qr.button.done" = "Gata";
+"qr.scan_hint" = "Scanați cu aplicația bancară";
+"qr.section.details" = "Detalii plată";
+"qr.label.recipient" = "Beneficiar";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Sumă";
+"qr.label.reference" = "Referință";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Partajează cod QR";
+"qr.button.copy_epc" = "Copiază șir EPC";
+"qr.alert.copied.title" = "Copiat!";
+"qr.alert.copied.message" = "Șirul EPC a fost copiat în clipboard";
+"qr.validation.title" = "Erori de validare";
+
+/* DraftsListView */
+"drafts.title" = "Ciorne salvate";
+"drafts.empty.title" = "Nicio ciornă salvată";
+"drafts.empty.subtitle" = "Salvați detalii de plată pentru a crea rapid coduri QR mai târziu";
+"drafts.swipe.delete" = "Șterge";
+"drafts.swipe.qrcode" = "Cod QR";
+"drafts.row.updated" = "Actualizat %@";
+
+/* EditDraftView */
+"edit.title" = "Editare ciornă";
+"edit.button.cancel" = "Anulare";
+"edit.button.save" = "Salvare";
+"edit.section.name" = "Numele ciornei";
+"edit.section.details" = "Detalii plată";
+"edit.field.draft_name" = "Numele ciornei";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Numele beneficiarului";
+"edit.field.amount" = "Sumă (opțional)";
+"edit.field.reference" = "Referință plată";
+"edit.button.advanced" = "Setări avansate";
+"edit.button.generate" = "Generează cod QR";
+"edit.button.save_as_new" = "Salvați ca schiță nouă";
+"edit.alert.save_new.title" = "Salvați ca schiță nouă";
+"edit.alert.save_new.message" = "Introduceți un nume pentru noua schiță";
+"edit.alert.save_new.placeholder" = "Numele schiței";
+"drafts.section.folders" = "Dosare";
+"drafts.section.drafts" = "Schițe";
+"drafts.folder.new_title" = "Dosar nou";
+"drafts.folder.new_placeholder" = "Numele dosarului";
+"drafts.folder.new_message" = "Introduceți un nume pentru noul dosar";
+"drafts.folder.draft_count" = "%d schiță/e";
+"drafts.folder.delete_title" = "Ștergeți dosarul";
+"drafts.folder.delete_message" = "Schițele din acest dosar vor fi mutate în lista principală";
+"drafts.folder.delete_confirm" = "Ștergeți";
+"drafts.folder.rename_title" = "Redenumiți dosarul";
+"drafts.folder.rename" = "Redenumiți";
+"drafts.swipe.move" = "Mutați";
+"drafts.move.title" = "Mutați în dosar";
+"drafts.move.no_folder" = "Fără dosar";
+"drafts.search.prompt" = "Căutați schițe";
+"drafts.search.no_results" = "Nu s-au găsit schițe";

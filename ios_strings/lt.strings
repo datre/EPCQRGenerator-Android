@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Kurti";
+"tab.drafts" = "Juodraščiai";
+
+/* SimplePaymentView */
+"simple.title" = "Kurti mokėjimą";
+"simple.header.subtitle" = "Kurkite SEPA mokėjimų QR kodus";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Netinkama IBAN kontrolinė suma";
+"simple.field.recipient" = "Gavėjo vardas";
+"simple.field.recipient.placeholder" = "Jonas Jonaitis";
+"simple.field.amount" = "Suma (neprivaloma)";
+"simple.field.reference" = "Mokėjimo paskirtis (neprivaloma)";
+"simple.field.reference.placeholder" = "Sąskaita 12345";
+"simple.button.generate" = "Generuoti QR kodą";
+"simple.button.advanced" = "Išplėstiniai";
+"simple.button.save" = "Išsaugoti juodraštį";
+"simple.alert.save.title" = "Išsaugoti juodraštį";
+"simple.alert.save.message" = "Įveskite šio juodraščio pavadinimą";
+"simple.alert.save.placeholder" = "Juodraščio pavadinimas";
+"simple.alert.save.cancel" = "Atšaukti";
+"simple.alert.save.confirm" = "Išsaugoti";
+"simple.draft.default_name" = "Mokėjimas %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Išplėstiniai nustatymai";
+"advanced.button.done" = "Atlikta";
+"advanced.section.technical" = "Techniniai laukai";
+"advanced.section.technical.footer" = "Šie laukai nustatyti standartinėms reikšmėms pagal EPC specifikaciją";
+"advanced.section.bank" = "Banko informacija";
+"advanced.section.purpose" = "Mokėjimo paskirtis";
+"advanced.section.references" = "Mokėjimo nuorodos";
+"advanced.section.references.footer" = "Pastaba: Naudokite struktūrizuotą nuorodą ARBA nestruktūrizuotą aprašymą, bet ne abu";
+"advanced.section.additional" = "Papildoma informacija";
+"advanced.field.servicetag" = "Paslaugos žymė";
+"advanced.field.servicetag.info" = "EPC QR kodams visada 'BCD'";
+"advanced.field.version" = "Versija";
+"advanced.field.version.info" = "EPC QR kodo versija, paprastai '002'";
+"advanced.field.charset" = "Simbolių rinkinys";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identifikacija";
+"advanced.field.identification.info" = "'SCT' = SEPA kredito pervedimas";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Banko identifikavimo kodas (neprivalomas). Galima palikti tuščią SEPA mokėjimams toje pačioje šalyje.";
+"advanced.field.purpose_code" = "Paskirties kodas";
+"advanced.field.purpose_code.info" = "4 simbolių SEPA paskirties kodas (neprivalomas). Pavyzdžiai: SALA (Atlyginimas), PENS (Pensija), SUPP (Tiekėjo mokėjimas)";
+"advanced.field.structured_ref" = "Struktūrizuota nuoroda";
+"advanced.field.structured_ref.info" = "ISO 11649 RF kreditoriaus nuoroda (neprivaloma). Naudojama automatiniam mokėjimų derinimui. Pavyzdys: RF18539007547034";
+"advanced.field.unstructured" = "Nestruktūrizuotas aprašymas";
+"advanced.field.unstructured.info" = "Laisvos formos mokėjimo nuoroda (maks. 140 simbolių). Šis pranešimas rodomas banko išraše.";
+"advanced.field.beneficiary_info" = "Gavėjo informacija";
+"advanced.field.beneficiary_info.info" = "Papildoma informacija nuo gavėjo mokėtojui (maks. 70 simbolių). Naudojama retai.";
+"advanced.field.beneficiary_info.placeholder" = "Dėkojame už jūsų mokėjimą";
+"advanced.chars_count" = "%d/%d simbolių";
+"advanced.info.title" = "Informacija";
+"advanced.info.ok" = "Gerai";
+
+/* QRCodeView */
+"qr.title" = "QR kodas";
+"qr.button.done" = "Atlikta";
+"qr.scan_hint" = "Nuskaitykite savo banko programa";
+"qr.section.details" = "Mokėjimo informacija";
+"qr.label.recipient" = "Gavėjas";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Suma";
+"qr.label.reference" = "Nuoroda";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Bendrinti QR kodą";
+"qr.button.copy_epc" = "Kopijuoti EPC eilutę";
+"qr.alert.copied.title" = "Nukopijuota!";
+"qr.alert.copied.message" = "EPC eilutė nukopijuota į iškarpinę";
+"qr.validation.title" = "Tikrinimo klaidos";
+
+/* DraftsListView */
+"drafts.title" = "Išsaugoti juodraščiai";
+"drafts.empty.title" = "Nėra išsaugotų juodraščių";
+"drafts.empty.subtitle" = "Išsaugokite mokėjimo duomenis, kad vėliau galėtumėte greitai kurti QR kodus";
+"drafts.swipe.delete" = "Ištrinti";
+"drafts.swipe.qrcode" = "QR kodas";
+"drafts.row.updated" = "Atnaujinta %@";
+
+/* EditDraftView */
+"edit.title" = "Redaguoti juodraštį";
+"edit.button.cancel" = "Atšaukti";
+"edit.button.save" = "Išsaugoti";
+"edit.section.name" = "Juodraščio pavadinimas";
+"edit.section.details" = "Mokėjimo informacija";
+"edit.field.draft_name" = "Juodraščio pavadinimas";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Gavėjo vardas";
+"edit.field.amount" = "Suma (neprivaloma)";
+"edit.field.reference" = "Mokėjimo paskirtis";
+"edit.button.advanced" = "Išplėstiniai nustatymai";
+"edit.button.generate" = "Generuoti QR kodą";
+"edit.button.save_as_new" = "Išsaugoti kaip naują juodraštį";
+"edit.alert.save_new.title" = "Išsaugoti kaip naują juodraštį";
+"edit.alert.save_new.message" = "Įveskite naujo juodraščio pavadinimą";
+"edit.alert.save_new.placeholder" = "Juodraščio pavadinimas";
+"drafts.section.folders" = "Aplankai";
+"drafts.section.drafts" = "Juodraščiai";
+"drafts.folder.new_title" = "Naujas aplankas";
+"drafts.folder.new_placeholder" = "Aplanko pavadinimas";
+"drafts.folder.new_message" = "Įveskite naujo aplanko pavadinimą";
+"drafts.folder.draft_count" = "%d juodraštis(-čiai)";
+"drafts.folder.delete_title" = "Ištrinti aplanką";
+"drafts.folder.delete_message" = "Šiame aplanke esantys juodraščiai bus perkelti į pagrindinį sąrašą";
+"drafts.folder.delete_confirm" = "Ištrinti";
+"drafts.folder.rename_title" = "Pervadinti aplanką";
+"drafts.folder.rename" = "Pervadinti";
+"drafts.swipe.move" = "Perkelti";
+"drafts.move.title" = "Perkelti į aplanką";
+"drafts.move.no_folder" = "Be aplanko";
+"drafts.search.prompt" = "Ieškoti juodraščių";
+"drafts.search.no_results" = "Juodraščių nerasta";

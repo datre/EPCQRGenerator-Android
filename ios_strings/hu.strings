@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Létrehozás";
+"tab.drafts" = "Vázlatok";
+
+/* SimplePaymentView */
+"simple.title" = "Fizetés létrehozása";
+"simple.header.subtitle" = "SEPA fizetési QR-kódok létrehozása";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Érvénytelen IBAN ellenőrzőszám";
+"simple.field.recipient" = "Kedvezményezett neve";
+"simple.field.recipient.placeholder" = "Kovács János";
+"simple.field.amount" = "Összeg (opcionális)";
+"simple.field.reference" = "Fizetési hivatkozás (opcionális)";
+"simple.field.reference.placeholder" = "Számla 12345";
+"simple.button.generate" = "QR-kód létrehozása";
+"simple.button.advanced" = "Speciális";
+"simple.button.save" = "Vázlat mentése";
+"simple.alert.save.title" = "Vázlat mentése";
+"simple.alert.save.message" = "Adjon nevet ennek a vázlatnak";
+"simple.alert.save.placeholder" = "Vázlat neve";
+"simple.alert.save.cancel" = "Mégse";
+"simple.alert.save.confirm" = "Mentés";
+"simple.draft.default_name" = "Fizetés %@ részére";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Speciális beállítások";
+"advanced.button.done" = "Kész";
+"advanced.section.technical" = "Technikai mezők";
+"advanced.section.technical.footer" = "Ezek a mezők az EPC specifikáció szerinti alapértékekre vannak beállítva";
+"advanced.section.bank" = "Banki adatok";
+"advanced.section.purpose" = "Fizetés célja";
+"advanced.section.references" = "Fizetési hivatkozások";
+"advanced.section.references.footer" = "Megjegyzés: Használjon strukturált hivatkozást VAGY strukturálatlan leírást, de ne mindkettőt";
+"advanced.section.additional" = "További információk";
+"advanced.field.servicetag" = "Szolgáltatáscímke";
+"advanced.field.servicetag.info" = "EPC QR-kódoknál mindig 'BCD'";
+"advanced.field.version" = "Verzió";
+"advanced.field.version.info" = "EPC QR-kód verzió, általában '002'";
+"advanced.field.charset" = "Karakterkészlet";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Azonosítás";
+"advanced.field.identification.info" = "'SCT' = SEPA átutalás";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Bank azonosítókód (opcionális). Elhagyható azonos országon belüli SEPA fizetéseknél.";
+"advanced.field.purpose_code" = "Célkód";
+"advanced.field.purpose_code.info" = "4 karakteres SEPA célkód (opcionális). Példák: SALA (Fizetés), PENS (Nyugdíj), SUPP (Szállítói kifizetés)";
+"advanced.field.structured_ref" = "Strukturált hivatkozás";
+"advanced.field.structured_ref.info" = "ISO 11649 RF hitelezői hivatkozás (opcionális). Automatikus fizetési egyeztetéshez használják. Példa: RF18539007547034";
+"advanced.field.unstructured" = "Strukturálatlan leírás";
+"advanced.field.unstructured.info" = "Szabad szöveges fizetési hivatkozás (max. 140 karakter). Ez az üzenet jelenik meg a bankszámlakivonaton.";
+"advanced.field.beneficiary_info" = "Kedvezményezett adatai";
+"advanced.field.beneficiary_info.info" = "A kedvezményezettől a fizető fél számára szóló kiegészítő információk (max. 70 karakter). Ritkán használt.";
+"advanced.field.beneficiary_info.placeholder" = "Köszönjük fizetését";
+"advanced.chars_count" = "%d/%d karakter";
+"advanced.info.title" = "Információ";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "QR-kód";
+"qr.button.done" = "Kész";
+"qr.scan_hint" = "Olvassa be banki alkalmazásával";
+"qr.section.details" = "Fizetési adatok";
+"qr.label.recipient" = "Kedvezményezett";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Összeg";
+"qr.label.reference" = "Hivatkozás";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "QR-kód megosztása";
+"qr.button.copy_epc" = "EPC karakterlánc másolása";
+"qr.alert.copied.title" = "Másolva!";
+"qr.alert.copied.message" = "EPC karakterlánc a vágólapra másolva";
+"qr.validation.title" = "Érvényesítési hibák";
+
+/* DraftsListView */
+"drafts.title" = "Mentett vázlatok";
+"drafts.empty.title" = "Nincsenek mentett vázlatok";
+"drafts.empty.subtitle" = "Mentse el a fizetési adatokat, hogy később gyorsan hozhasson létre QR-kódokat";
+"drafts.swipe.delete" = "Törlés";
+"drafts.swipe.qrcode" = "QR-kód";
+"drafts.row.updated" = "Frissítve: %@";
+
+/* EditDraftView */
+"edit.title" = "Vázlat szerkesztése";
+"edit.button.cancel" = "Mégse";
+"edit.button.save" = "Mentés";
+"edit.section.name" = "Vázlat neve";
+"edit.section.details" = "Fizetési adatok";
+"edit.field.draft_name" = "Vázlat neve";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Kedvezményezett neve";
+"edit.field.amount" = "Összeg (opcionális)";
+"edit.field.reference" = "Fizetési hivatkozás";
+"edit.button.advanced" = "Speciális beállítások";
+"edit.button.generate" = "QR-kód létrehozása";
+"edit.button.save_as_new" = "Mentés új piszkozatként";
+"edit.alert.save_new.title" = "Mentés új piszkozatként";
+"edit.alert.save_new.message" = "Adjon nevet az új piszkozatnak";
+"edit.alert.save_new.placeholder" = "Piszkozat neve";
+"drafts.section.folders" = "Mappák";
+"drafts.section.drafts" = "Piszkozatok";
+"drafts.folder.new_title" = "Új mappa";
+"drafts.folder.new_placeholder" = "Mappa neve";
+"drafts.folder.new_message" = "Adja meg az új mappa nevét";
+"drafts.folder.draft_count" = "%d piszkozat";
+"drafts.folder.delete_title" = "Mappa törlése";
+"drafts.folder.delete_message" = "A mappában lévő piszkozatok a főlistába kerülnek";
+"drafts.folder.delete_confirm" = "Törlés";
+"drafts.folder.rename_title" = "Mappa átnevezése";
+"drafts.folder.rename" = "Átnevezés";
+"drafts.swipe.move" = "Áthelyezés";
+"drafts.move.title" = "Áthelyezés mappába";
+"drafts.move.no_folder" = "Mappa nélkül";
+"drafts.search.prompt" = "Piszkozatok keresése";
+"drafts.search.no_results" = "Nem található piszkozat";

@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Izveidot";
+"tab.drafts" = "Melnraksti";
+
+/* SimplePaymentView */
+"simple.title" = "Izveidot maksājumu";
+"simple.header.subtitle" = "Izveidojiet QR kodus SEPA maksājumiem";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Nederīga IBAN pārbaudes summa";
+"simple.field.recipient" = "Saņēmēja vārds";
+"simple.field.recipient.placeholder" = "Jānis Bērziņš";
+"simple.field.amount" = "Summa (pēc izvēles)";
+"simple.field.reference" = "Maksājuma atsauce (pēc izvēles)";
+"simple.field.reference.placeholder" = "Rēķins 12345";
+"simple.button.generate" = "Ģenerēt QR kodu";
+"simple.button.advanced" = "Papildus";
+"simple.button.save" = "Saglabāt melnrakstu";
+"simple.alert.save.title" = "Saglabāt melnrakstu";
+"simple.alert.save.message" = "Ievadiet šī melnraksta nosaukumu";
+"simple.alert.save.placeholder" = "Melnraksta nosaukums";
+"simple.alert.save.cancel" = "Atcelt";
+"simple.alert.save.confirm" = "Saglabāt";
+"simple.draft.default_name" = "Maksājums %@ saņēmējam";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Papildu iestatījumi";
+"advanced.button.done" = "Gatavs";
+"advanced.section.technical" = "Tehniskie lauki";
+"advanced.section.technical.footer" = "Šie lauki ir iestatīti uz standarta vērtībām saskaņā ar EPC specifikāciju";
+"advanced.section.bank" = "Bankas informācija";
+"advanced.section.purpose" = "Maksājuma mērķis";
+"advanced.section.references" = "Maksājuma atsauces";
+"advanced.section.references.footer" = "Piezīme: Izmantojiet vai nu strukturētu atsauci, VAI nestrukturētu aprakstu, bet ne abus";
+"advanced.section.additional" = "Papildu informācija";
+"advanced.field.servicetag" = "Pakalpojuma tags";
+"advanced.field.servicetag.info" = "EPC QR kodiem vienmēr 'BCD'";
+"advanced.field.version" = "Versija";
+"advanced.field.version.info" = "EPC QR koda versija, parasti '002'";
+"advanced.field.charset" = "Rakstzīmju kopa";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identifikācija";
+"advanced.field.identification.info" = "'SCT' = SEPA kredīta pārskaitījums";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Bankas identifikācijas kods (pēc izvēles). Var atstāt tukšu SEPA maksājumiem vienas valsts ietvaros.";
+"advanced.field.purpose_code" = "Mērķa kods";
+"advanced.field.purpose_code.info" = "4 rakstzīmju SEPA mērķa kods (pēc izvēles). Piemēri: SALA (Alga), PENS (Pensija), SUPP (Piegādātāja maksājums)";
+"advanced.field.structured_ref" = "Strukturētā atsauce";
+"advanced.field.structured_ref.info" = "ISO 11649 RF kreditora atsauce (pēc izvēles). Izmanto automātiskai maksājumu saskaņošanai. Piemērs: RF18539007547034";
+"advanced.field.unstructured" = "Nestrukturēts apraksts";
+"advanced.field.unstructured.info" = "Brīvā teksta maksājuma atsauce (maks. 140 rakstzīmes). Šis ziņojums parādās bankas izrakstā.";
+"advanced.field.beneficiary_info" = "Saņēmēja informācija";
+"advanced.field.beneficiary_info.info" = "Papildu informācija no saņēmēja maksātājam (maks. 70 rakstzīmes). Izmanto reti.";
+"advanced.field.beneficiary_info.placeholder" = "Paldies par jūsu maksājumu";
+"advanced.chars_count" = "%d/%d rakstzīmes";
+"advanced.info.title" = "Informācija";
+"advanced.info.ok" = "Labi";
+
+/* QRCodeView */
+"qr.title" = "QR kods";
+"qr.button.done" = "Gatavs";
+"qr.scan_hint" = "Skenējiet ar savu bankas lietotni";
+"qr.section.details" = "Maksājuma informācija";
+"qr.label.recipient" = "Saņēmējs";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Summa";
+"qr.label.reference" = "Atsauce";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Kopīgot QR kodu";
+"qr.button.copy_epc" = "Kopēt EPC virkni";
+"qr.alert.copied.title" = "Nokopēts!";
+"qr.alert.copied.message" = "EPC virkne nokopēta starpliktuvē";
+"qr.validation.title" = "Validācijas kļūdas";
+
+/* DraftsListView */
+"drafts.title" = "Saglabātie melnraksti";
+"drafts.empty.title" = "Nav saglabātu melnrakstu";
+"drafts.empty.subtitle" = "Saglabājiet maksājuma datus, lai vēlāk ātri izveidotu QR kodus";
+"drafts.swipe.delete" = "Dzēst";
+"drafts.swipe.qrcode" = "QR kods";
+"drafts.row.updated" = "Atjaunināts %@";
+
+/* EditDraftView */
+"edit.title" = "Rediģēt melnrakstu";
+"edit.button.cancel" = "Atcelt";
+"edit.button.save" = "Saglabāt";
+"edit.section.name" = "Melnraksta nosaukums";
+"edit.section.details" = "Maksājuma informācija";
+"edit.field.draft_name" = "Melnraksta nosaukums";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Saņēmēja vārds";
+"edit.field.amount" = "Summa (pēc izvēles)";
+"edit.field.reference" = "Maksājuma atsauce";
+"edit.button.advanced" = "Papildu iestatījumi";
+"edit.button.generate" = "Ģenerēt QR kodu";
+"edit.button.save_as_new" = "Saglabāt kā jaunu melnrakstu";
+"edit.alert.save_new.title" = "Saglabāt kā jaunu melnrakstu";
+"edit.alert.save_new.message" = "Ievadiet nosaukumu jaunajam melnrakstam";
+"edit.alert.save_new.placeholder" = "Melnraksta nosaukums";
+"drafts.section.folders" = "Mapes";
+"drafts.section.drafts" = "Melnraksti";
+"drafts.folder.new_title" = "Jauna mape";
+"drafts.folder.new_placeholder" = "Mapes nosaukums";
+"drafts.folder.new_message" = "Ievadiet jaunās mapes nosaukumu";
+"drafts.folder.draft_count" = "%d melnraksts(-i)";
+"drafts.folder.delete_title" = "Dzēst mapi";
+"drafts.folder.delete_message" = "Šajā mapē esošie melnraksti tiks pārvietoti uz galveno sarakstu";
+"drafts.folder.delete_confirm" = "Dzēst";
+"drafts.folder.rename_title" = "Pārdēvēt mapi";
+"drafts.folder.rename" = "Pārdēvēt";
+"drafts.swipe.move" = "Pārvietot";
+"drafts.move.title" = "Pārvietot uz mapi";
+"drafts.move.no_folder" = "Bez mapes";
+"drafts.search.prompt" = "Meklēt melnrakstus";
+"drafts.search.no_results" = "Melnraksti nav atrasti";

@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Oħloq";
+"tab.drafts" = "Abbozzi";
+
+/* SimplePaymentView */
+"simple.title" = "Oħloq ħlas";
+"simple.header.subtitle" = "Oħloq kodiċi QR għall-ħlasijiet SEPA";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Checksum IBAN invalidu";
+"simple.field.recipient" = "Isem il-benefiċjarju";
+"simple.field.recipient.placeholder" = "Joe Borg";
+"simple.field.amount" = "Ammont (fakultattiv)";
+"simple.field.reference" = "Referenza tal-ħlas (fakultattiv)";
+"simple.field.reference.placeholder" = "Fattura 12345";
+"simple.button.generate" = "Ġenera kodiċi QR";
+"simple.button.advanced" = "Avvanzat";
+"simple.button.save" = "Issejvja abbozz";
+"simple.alert.save.title" = "Issejvja abbozz";
+"simple.alert.save.message" = "Daħħal isem għal dan l-abbozz";
+"simple.alert.save.placeholder" = "Isem l-abbozz";
+"simple.alert.save.cancel" = "Ikkanċella";
+"simple.alert.save.confirm" = "Issejvja";
+"simple.draft.default_name" = "Ħlas lil %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Settings avvanzati";
+"advanced.button.done" = "Lest";
+"advanced.section.technical" = "Oqsma tekniċi";
+"advanced.section.technical.footer" = "Dawn il-oqsma huma ssettjati għal valuri standard skont l-ispeċifikazzjoni EPC";
+"advanced.section.bank" = "Informazzjoni tal-bank";
+"advanced.section.purpose" = "Skop tal-ħlas";
+"advanced.section.references" = "Referenzi tal-ħlas";
+"advanced.section.references.footer" = "Nota: Uża jew referenza strutturata JEW deskrizzjoni mhux strutturata, mhux it-tnejn";
+"advanced.section.additional" = "Informazzjoni addizzjonali";
+"advanced.field.servicetag" = "Tag tas-servizz";
+"advanced.field.servicetag.info" = "Dejjem 'BCD' għall-kodiċi QR EPC";
+"advanced.field.version" = "Verżjoni";
+"advanced.field.version.info" = "Verżjoni tal-kodiċi QR EPC, tipikament '002'";
+"advanced.field.charset" = "Sett tal-karattri";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identifikazzjoni";
+"advanced.field.identification.info" = "'SCT' = Trasferiment ta' kreditu SEPA";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Kodiċi tal-identifikazzjoni tal-bank (fakultattiv). Jista' jitħalla vojt għall-ħlasijiet SEPA fl-istess pajjiż.";
+"advanced.field.purpose_code" = "Kodiċi tal-iskop";
+"advanced.field.purpose_code.info" = "Kodiċi tal-iskop SEPA ta' 4 karattri (fakultattiv). Eżempji: SALA (Salarju), PENS (Pensjoni), SUPP (Ħlas tal-fornitur)";
+"advanced.field.structured_ref" = "Referenza strutturata";
+"advanced.field.structured_ref.info" = "Referenza tal-kreditur RF ISO 11649 (fakultattiv). Tintuża għar-rikonċiljazzjoni awtomatika tal-ħlasijiet. Eżempju: RF18539007547034";
+"advanced.field.unstructured" = "Deskrizzjoni mhux strutturata";
+"advanced.field.unstructured.info" = "Referenza tal-ħlas f'test liberu (maks. 140 karattru). Din il-messaġġ tidher fuq l-estratt tal-bank.";
+"advanced.field.beneficiary_info" = "Informazzjoni tal-benefiċjarju";
+"advanced.field.beneficiary_info.info" = "Informazzjoni addizzjonali mill-benefiċjarju lill-pagatur (maks. 70 karattru). Rari użat.";
+"advanced.field.beneficiary_info.placeholder" = "Grazzi għall-ħlas tiegħek";
+"advanced.chars_count" = "%d/%d karattri";
+"advanced.info.title" = "Informazzjoni";
+"advanced.info.ok" = "OK";
+
+/* QRCodeView */
+"qr.title" = "Kodiċi QR";
+"qr.button.done" = "Lest";
+"qr.scan_hint" = "Iskenja bl-applikazzjoni tal-bank tiegħek";
+"qr.section.details" = "Dettalji tal-ħlas";
+"qr.label.recipient" = "Benefiċjarju";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Ammont";
+"qr.label.reference" = "Referenza";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Aqsam il-kodiċi QR";
+"qr.button.copy_epc" = "Ikkopja l-kolonja EPC";
+"qr.alert.copied.title" = "Ikkopjat!";
+"qr.alert.copied.message" = "Il-kolonja EPC ġiet ikkopjata fil-clipboard";
+"qr.validation.title" = "Żbalji ta' validazzjoni";
+
+/* DraftsListView */
+"drafts.title" = "Abbozzi ssalvati";
+"drafts.empty.title" = "Ebda abbozzi ssalvati";
+"drafts.empty.subtitle" = "Issejvja d-dettalji tal-ħlas biex toħloq kodiċi QR malajr aktar tard";
+"drafts.swipe.delete" = "Ħassar";
+"drafts.swipe.qrcode" = "Kodiċi QR";
+"drafts.row.updated" = "Aġġornat %@";
+
+/* EditDraftView */
+"edit.title" = "Editja abbozz";
+"edit.button.cancel" = "Ikkanċella";
+"edit.button.save" = "Issejvja";
+"edit.section.name" = "Isem l-abbozz";
+"edit.section.details" = "Dettalji tal-ħlas";
+"edit.field.draft_name" = "Isem l-abbozz";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Isem il-benefiċjarju";
+"edit.field.amount" = "Ammont (fakultattiv)";
+"edit.field.reference" = "Referenza tal-ħlas";
+"edit.button.advanced" = "Settings avvanzati";
+"edit.button.generate" = "Ġenera kodiċi QR";
+"edit.button.save_as_new" = "Issejvja bħala abbozz ġdid";
+"edit.alert.save_new.title" = "Issejvja bħala abbozz ġdid";
+"edit.alert.save_new.message" = "Daħħal isem għall-abbozz ġdid";
+"edit.alert.save_new.placeholder" = "Isem l-abbozz";
+"drafts.section.folders" = "Folters";
+"drafts.section.drafts" = "Abbozzi";
+"drafts.folder.new_title" = "Folder Ġdid";
+"drafts.folder.new_placeholder" = "Isem il-Folder";
+"drafts.folder.new_message" = "Daħħal isem għall-folder ġdid";
+"drafts.folder.draft_count" = "%d abbozz(i)";
+"drafts.folder.delete_title" = "Ħassar il-Folder";
+"drafts.folder.delete_message" = "L-abbozzi f'dan il-folder se jiġu mċaqalqa fil-lista prinċipali";
+"drafts.folder.delete_confirm" = "Ħassar";
+"drafts.folder.rename_title" = "Issemmi mill-ġdid il-Folder";
+"drafts.folder.rename" = "Issemmi mill-ġdid";
+"drafts.swipe.move" = "Ċaqlaq";
+"drafts.move.title" = "Ċaqlaq fil-Folder";
+"drafts.move.no_folder" = "Ebda Folder";
+"drafts.search.prompt" = "Fittex abbozzi";
+"drafts.search.no_results" = "Ma nstab ebda abbozz";

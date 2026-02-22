@@ -1,0 +1,30 @@
+## Android / Gradle
+.gradle/
+/local.properties
+/build/
+app/build/
+app/release/
+
+## Android Studio / IntelliJ IDEA
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+*.iml
+
+## macOS
+.DS_Store
+**/.DS_Store
+
+## Keystore / signing
+*.jks
+*.keystore
+keystore.properties
+
+## Kotlin incremental compilation
+.kotlin/
+
+## ProGuard generated files (keep rules, but not generated mappings)
+app/proguard-rules-generated.pro

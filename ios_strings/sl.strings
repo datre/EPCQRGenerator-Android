@@ -1,0 +1,116 @@
+/* Tab Bar */
+"tab.create" = "Ustvari";
+"tab.drafts" = "Osnutki";
+
+/* SimplePaymentView */
+"simple.title" = "Ustvari plačilo";
+"simple.header.subtitle" = "Ustvarite QR kode za plačila SEPA";
+"simple.field.iban" = "IBAN";
+"simple.field.iban.placeholder" = "DE89 3704 0044 0532 0130 00";
+"simple.field.iban.invalid" = "Neveljavna kontrolna vsota IBAN";
+"simple.field.recipient" = "Ime prejemnika";
+"simple.field.recipient.placeholder" = "Janez Novak";
+"simple.field.amount" = "Znesek (neobvezno)";
+"simple.field.reference" = "Sklic plačila (neobvezno)";
+"simple.field.reference.placeholder" = "Račun 12345";
+"simple.button.generate" = "Ustvari QR kodo";
+"simple.button.advanced" = "Napredno";
+"simple.button.save" = "Shrani osnutek";
+"simple.alert.save.title" = "Shrani osnutek";
+"simple.alert.save.message" = "Vnesite ime tega osnutka";
+"simple.alert.save.placeholder" = "Ime osnutka";
+"simple.alert.save.cancel" = "Prekliči";
+"simple.alert.save.confirm" = "Shrani";
+"simple.draft.default_name" = "Plačilo za %@";
+
+/* AdvancedPaymentView */
+"advanced.title" = "Napredne nastavitve";
+"advanced.button.done" = "Končano";
+"advanced.section.technical" = "Tehnična polja";
+"advanced.section.technical.footer" = "Ta polja so nastavljena na standardne vrednosti v skladu s specifikacijo EPC";
+"advanced.section.bank" = "Bančni podatki";
+"advanced.section.purpose" = "Namen plačila";
+"advanced.section.references" = "Sklici plačila";
+"advanced.section.references.footer" = "Opomba: Uporabite bodisi strukturiran sklic ALI nestrukturiran opis, ne obojega";
+"advanced.section.additional" = "Dodatne informacije";
+"advanced.field.servicetag" = "Servisna oznaka";
+"advanced.field.servicetag.info" = "Za QR kode EPC vedno 'BCD'";
+"advanced.field.version" = "Različica";
+"advanced.field.version.info" = "Različica QR kode EPC, običajno '002'";
+"advanced.field.charset" = "Nabor znakov";
+"advanced.field.charset.info" = "1 = UTF-8, 2 = ISO 8859-1, 3 = ISO 8859-2, 4 = ISO 8859-4, 5 = ISO 8859-5, 6 = ISO 8859-7, 7 = ISO 8859-10, 8 = ISO 8859-15";
+"advanced.field.identification" = "Identifikacija";
+"advanced.field.identification.info" = "'SCT' = SEPA kreditni prenos";
+"advanced.field.bic" = "BIC/SWIFT";
+"advanced.field.bic.info" = "Identifikacijska koda banke (neobvezno). Lahko ostane prazno za plačila SEPA znotraj iste države.";
+"advanced.field.purpose_code" = "Koda namena";
+"advanced.field.purpose_code.info" = "4-znakovna koda namena SEPA (neobvezno). Primeri: SALA (Plača), PENS (Pokojnina), SUPP (Plačilo dobavitelju)";
+"advanced.field.structured_ref" = "Strukturiran sklic";
+"advanced.field.structured_ref.info" = "ISO 11649 RF sklic upnika (neobvezno). Uporablja se za samodejno usklajevanje plačil. Primer: RF18539007547034";
+"advanced.field.unstructured" = "Nestrukturiran opis";
+"advanced.field.unstructured.info" = "Sklic plačila v prostem besedilu (maks. 140 znakov). To sporočilo se prikaže na bančnem izpisku.";
+"advanced.field.beneficiary_info" = "Podatki o prejemniku";
+"advanced.field.beneficiary_info.info" = "Dodatne informacije od prejemnika plačniku (maks. 70 znakov). Redko se uporablja.";
+"advanced.field.beneficiary_info.placeholder" = "Hvala za vaše plačilo";
+"advanced.chars_count" = "%d/%d znakov";
+"advanced.info.title" = "Informacije";
+"advanced.info.ok" = "V redu";
+
+/* QRCodeView */
+"qr.title" = "QR koda";
+"qr.button.done" = "Končano";
+"qr.scan_hint" = "Skenirajte z bančno aplikacijo";
+"qr.section.details" = "Podrobnosti plačila";
+"qr.label.recipient" = "Prejemnik";
+"qr.label.iban" = "IBAN";
+"qr.label.amount" = "Znesek";
+"qr.label.reference" = "Sklic";
+"qr.label.bic" = "BIC";
+"qr.amount_format" = "%@ EUR";
+"qr.button.share" = "Deli QR kodo";
+"qr.button.copy_epc" = "Kopiraj niz EPC";
+"qr.alert.copied.title" = "Kopirano!";
+"qr.alert.copied.message" = "Niz EPC je bil kopiran v odložišče";
+"qr.validation.title" = "Napake pri preverjanju";
+
+/* DraftsListView */
+"drafts.title" = "Shranjeni osnutki";
+"drafts.empty.title" = "Ni shranjenih osnutkov";
+"drafts.empty.subtitle" = "Shranite podatke o plačilu za hitro ustvarjanje QR kod pozneje";
+"drafts.swipe.delete" = "Izbriši";
+"drafts.swipe.qrcode" = "QR koda";
+"drafts.row.updated" = "Posodobljeno %@";
+
+/* EditDraftView */
+"edit.title" = "Uredi osnutek";
+"edit.button.cancel" = "Prekliči";
+"edit.button.save" = "Shrani";
+"edit.section.name" = "Ime osnutka";
+"edit.section.details" = "Podrobnosti plačila";
+"edit.field.draft_name" = "Ime osnutka";
+"edit.field.iban" = "IBAN";
+"edit.field.recipient" = "Ime prejemnika";
+"edit.field.amount" = "Znesek (neobvezno)";
+"edit.field.reference" = "Sklic plačila";
+"edit.button.advanced" = "Napredne nastavitve";
+"edit.button.generate" = "Ustvari QR kodo";
+"edit.button.save_as_new" = "Shrani kot nov osnutek";
+"edit.alert.save_new.title" = "Shrani kot nov osnutek";
+"edit.alert.save_new.message" = "Vnesite ime za novi osnutek";
+"edit.alert.save_new.placeholder" = "Ime osnutka";
+"drafts.section.folders" = "Mape";
+"drafts.section.drafts" = "Osnutki";
+"drafts.folder.new_title" = "Nova mapa";
+"drafts.folder.new_placeholder" = "Ime mape";
+"drafts.folder.new_message" = "Vnesite ime za novo mapo";
+"drafts.folder.draft_count" = "%d osnutek/kov";
+"drafts.folder.delete_title" = "Izbriši mapo";
+"drafts.folder.delete_message" = "Osnutki v tej mapi bodo premaknjeni na glavni seznam";
+"drafts.folder.delete_confirm" = "Izbriši";
+"drafts.folder.rename_title" = "Preimenuj mapo";
+"drafts.folder.rename" = "Preimenuj";
+"drafts.swipe.move" = "Premakni";
+"drafts.move.title" = "Premakni v mapo";
+"drafts.move.no_folder" = "Brez mape";
+"drafts.search.prompt" = "Iskanje osnutkov";
+"drafts.search.no_results" = "Ni najdenih osnutkov";
